@@ -1,0 +1,203 @@
+{
+  "contrato_csv": "OK",
+  "pruebas": ".........................................                                [100%]\n41 passed in 3.07s",
+  "escenarios": {
+    "repeticion": {
+      "niveles": {
+        "MEDIA": 91389,
+        "SIN_ALERTA_OBSERVADA": 35579,
+        "BAJA": 10830,
+        "ALTA": 7867,
+        "DATOS_INSUFICIENTES": 4335
+      },
+      "razones": {
+        "RECIBIDO_NO_CUBIERTO_ANTIGUO": 88436,
+        "SIN_ALERTA_OBSERVADA": 35579,
+        "PENDIENTE_RECEPCION_VENCIDO": 10532,
+        "EXCESO_FACTURADO": 7867,
+        "DATOS_INSUFICIENTES": 4335,
+        "FACTURADO_SOBRE_RECIBIDO_VENCIDO": 2897,
+        "MICRODIFERENCIA": 287,
+        "CADENA_CONTABLE_INCOMPLETA": 54,
+        "PROVEEDOR_SIN_MAESTRO": 11,
+        "RECEPCION_NEGATIVA": 1,
+        "FECHA_ORDEN_NO_UTILIZABLE": 1
+      },
+      "tiempos": {
+        "lectura_validacion_s": 3.860612599994056,
+        "integracion_s": 27.619683500030078,
+        "ranking_s": 13.118225599988364,
+        "total_lectura_hasta_evidencia_s": 53.15797130006831
+      },
+      "rss_pico_observado_bytes": 1597050880,
+      "resultado_sha256": "e8a1afa728c267e7e983046fd45bfa27db547f06b0d4f24f6707a56c44586636",
+      "top_k": {
+        "50": {
+          "comunes": 50,
+          "jaccard": 1.0
+        },
+        "100": {
+          "comunes": 100,
+          "jaccard": 1.0
+        },
+        "200": {
+          "comunes": 200,
+          "jaccard": 1.0
+        }
+      },
+      "top100_por_moneda": {
+        "COP": 100,
+        "USD": 100,
+        "EUR": 100
+      },
+      "igualdad_byte_a_byte": true
+    },
+    "dias_15": {
+      "niveles": {
+        "MEDIA": 97478,
+        "SIN_ALERTA_OBSERVADA": 28212,
+        "BAJA": 12108,
+        "ALTA": 7867,
+        "DATOS_INSUFICIENTES": 4335
+      },
+      "razones": {
+        "RECIBIDO_NO_CUBIERTO_ANTIGUO": 94455,
+        "SIN_ALERTA_OBSERVADA": 28212,
+        "PENDIENTE_RECEPCION_VENCIDO": 11836,
+        "EXCESO_FACTURADO": 7867,
+        "DATOS_INSUFICIENTES": 4335,
+        "FACTURADO_SOBRE_RECIBIDO_VENCIDO": 2967,
+        "MICRODIFERENCIA": 265,
+        "CADENA_CONTABLE_INCOMPLETA": 54,
+        "PROVEEDOR_SIN_MAESTRO": 7,
+        "RECEPCION_NEGATIVA": 1,
+        "FECHA_ORDEN_NO_UTILIZABLE": 1
+      },
+      "tiempos": {
+        "lectura_validacion_s": 4.1440671000164,
+        "integracion_s": 26.44175259990152,
+        "ranking_s": 12.910056299995631,
+        "total_lectura_hasta_evidencia_s": 51.568454299937
+      },
+      "rss_pico_observado_bytes": 1548021760,
+      "resultado_sha256": "19f660d56a2d35412e5c2799d21f28db102d8a4337ce174bc47956b9ea0f18df",
+      "top_k": {
+        "50": {
+          "comunes": 48,
+          "jaccard": 0.9230769230769231
+        },
+        "100": {
+          "comunes": 97,
+          "jaccard": 0.941747572815534
+        },
+        "200": {
+          "comunes": 196,
+          "jaccard": 0.9607843137254902
+        }
+      },
+      "top100_por_moneda": {
+        "COP": 97,
+        "USD": 99,
+        "EUR": 100
+      }
+    },
+    "dias_60": {
+      "niveles": {
+        "MEDIA": 79890,
+        "SIN_ALERTA_OBSERVADA": 49287,
+        "BAJA": 8621,
+        "ALTA": 7867,
+        "DATOS_INSUFICIENTES": 4335
+      },
+      "razones": {
+        "RECIBIDO_NO_CUBIERTO_ANTIGUO": 77191,
+        "SIN_ALERTA_OBSERVADA": 49287,
+        "PENDIENTE_RECEPCION_VENCIDO": 8261,
+        "EXCESO_FACTURADO": 7867,
+        "DATOS_INSUFICIENTES": 4335,
+        "FACTURADO_SOBRE_RECIBIDO_VENCIDO": 2643,
+        "MICRODIFERENCIA": 346,
+        "CADENA_CONTABLE_INCOMPLETA": 54,
+        "PROVEEDOR_SIN_MAESTRO": 14,
+        "RECEPCION_NEGATIVA": 1,
+        "FECHA_ORDEN_NO_UTILIZABLE": 1
+      },
+      "tiempos": {
+        "lectura_validacion_s": 4.147799400030635,
+        "integracion_s": 26.690676599973813,
+        "ranking_s": 13.759296800009906,
+        "total_lectura_hasta_evidencia_s": 52.54008980002254
+      },
+      "rss_pico_observado_bytes": 1574948864,
+      "resultado_sha256": "f1e5dd8f3e9fd3c8e7d34c5b7f25ac524dd9b58300f3ccb2c4f3836619fecff7",
+      "top_k": {
+        "50": {
+          "comunes": 48,
+          "jaccard": 0.9230769230769231
+        },
+        "100": {
+          "comunes": 97,
+          "jaccard": 0.941747572815534
+        },
+        "200": {
+          "comunes": 197,
+          "jaccard": 0.9704433497536946
+        }
+      },
+      "top100_por_moneda": {
+        "COP": 97,
+        "USD": 98,
+        "EUR": 98
+      }
+    },
+    "anuladas_incluidas": {
+      "niveles": {
+        "MEDIA": 90838,
+        "SIN_ALERTA_OBSERVADA": 35688,
+        "BAJA": 10711,
+        "ALTA": 8504,
+        "DATOS_INSUFICIENTES": 4259
+      },
+      "razones": {
+        "RECIBIDO_NO_CUBIERTO_ANTIGUO": 87703,
+        "SIN_ALERTA_OBSERVADA": 35688,
+        "PENDIENTE_RECEPCION_VENCIDO": 10409,
+        "EXCESO_FACTURADO": 8504,
+        "DATOS_INSUFICIENTES": 4259,
+        "FACTURADO_SOBRE_RECIBIDO_VENCIDO": 3012,
+        "MICRODIFERENCIA": 291,
+        "CADENA_CONTABLE_INCOMPLETA": 121,
+        "PROVEEDOR_SIN_MAESTRO": 11,
+        "RECEPCION_NEGATIVA": 1,
+        "FECHA_ORDEN_NO_UTILIZABLE": 1
+      },
+      "tiempos": {
+        "lectura_validacion_s": 4.086589099955745,
+        "integracion_s": 25.579003499937244,
+        "ranking_s": 11.292826700024307,
+        "total_lectura_hasta_evidencia_s": 47.109728800016455
+      },
+      "rss_pico_observado_bytes": 1532448768,
+      "resultado_sha256": "f3d5314725c1ad4775a5ac3f327e357d5a8f68f7291d4e3bcfc9aec21c347d78",
+      "top_k": {
+        "50": {
+          "comunes": 45,
+          "jaccard": 0.8181818181818182
+        },
+        "100": {
+          "comunes": 90,
+          "jaccard": 0.8181818181818182
+        },
+        "200": {
+          "comunes": 179,
+          "jaccard": 0.8099547511312217
+        }
+      },
+      "top100_por_moneda": {
+        "COP": 89,
+        "USD": 91,
+        "EUR": 91
+      }
+    }
+  }
+}

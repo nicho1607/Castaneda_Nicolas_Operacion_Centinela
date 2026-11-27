@@ -1,0 +1,10 @@
+{
+  "paquete": "C:\\Users\\nicol\\OneDrive\\Escritorio\\Paquete_Candidatos\\Castañeda_Nicolás_Operacion_Centinela.zip",
+  "bytes": 12654133,
+  "sha256": "88a8f9c01e813b086495c145f5e8294e9cde7e56c8250fe4faba0226e6b6e658",
+  "archivos": 50,
+  "crc": "OK",
+  "ejecucion_extraida": "CSV idéntico byte a byte usando entorno existente y fuentes originales",
+  "originales_sin_cambios": true,
+  "entorno_limpio_no_verificado": true
+}

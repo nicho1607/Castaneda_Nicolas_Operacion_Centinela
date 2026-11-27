@@ -1,0 +1,20 @@
+control,valor,estado
+filas_posiciones_integradas,383525,OK
+filas_senales_posicion,383525,OK
+filas_senales_contables_orden,150000,OK
+filas_recepciones_por_posicion,259169,OK
+filas_facturacion_por_posicion,65523,OK
+filas_netos_factura_contexto,53303,OK
+filas_puente_factura_orden,54902,OK
+filas_ranking_interno,150000,OK
+ordenes_proveedor_sin_maestro,40,REVISAR
+facturas_proveedor_sin_maestro,23,REVISAR
+ordenes_usuario_sin_maestro,0,OK
+recepciones_usuario_sin_maestro,0,OK
+historico_orden_sin_cabecera,0,OK
+historico_etiqueta_vacia,1,REVISAR
+historico_positivo_cierre_posterior,2210,REVISAR
+conservaciones_y_cardinalidades_modulos,sin excepciones,OK
+unicidad_orden_final,150000,OK
+rango_puntaje_0_100,True,OK
+ordenes_posteriores_al_corte_fuera_del_ranking,0,INFORMATIVO

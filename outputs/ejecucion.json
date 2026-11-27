@@ -1,0 +1,161 @@
+{
+  "corte": "2026-11-30",
+  "fecha_generacion": "2026-11-27T15:20:13.217402+00:00",
+  "dias_minimos": 30,
+  "incluir_anuladas": false,
+  "formula": "0 si S=0; 30*S + 5*min(max(edad,0)/90,1) + 5*percentil_materialidad_por_moneda",
+  "tolerancia_escalado_cantidad": "0.01",
+  "tolerancia_escalado_importe": "0.01",
+  "datos": "../datos",
+  "fuentes": [
+    {
+      "archivo": "catalogo_cuentas.csv",
+      "registros": 10,
+      "repetidas_exactas": 0,
+      "sha256": "3868aeb94083ac021943b6ae653f5225718b8019be00d36175b282f0681ca89c"
+    },
+    {
+      "archivo": "detalle_facturas.csv",
+      "registros": 130862,
+      "repetidas_exactas": 18243,
+      "sha256": "93053ec0c04740efe691924d17ddab3367a79e788642117ed50300f860bdfea1"
+    },
+    {
+      "archivo": "facturas.csv",
+      "registros": 75000,
+      "repetidas_exactas": 0,
+      "sha256": "0d28e4b3be9b480240897ecdf4492b4d92b774d0d78f661bb82762a6fe9c8954"
+    },
+    {
+      "archivo": "incidencias_historicas.csv",
+      "registros": 123316,
+      "repetidas_exactas": 500,
+      "sha256": "b2bcf5d906629424dba16c05727d618c6461fb93dbab6bd24bb2e70b7aa93aae"
+    },
+    {
+      "archivo": "movimientos_contables.csv",
+      "registros": 83810,
+      "repetidas_exactas": 0,
+      "sha256": "690ffea243c3aea88228c5c6b6873df331579813077e3c759d17d1ed883ec23c"
+    },
+    {
+      "archivo": "ordenes_compra.csv",
+      "registros": 150000,
+      "repetidas_exactas": 0,
+      "sha256": "d391b9e4eb8a74cc86300ba423597e9f2f9fe4a93d0bf32f2a85ebe444ca41ec"
+    },
+    {
+      "archivo": "posiciones_orden.csv",
+      "registros": 383775,
+      "repetidas_exactas": 250,
+      "sha256": "26c0d810dc3847f00da848c2a448c6795750e3b5135abc03cb18948a28263439"
+    },
+    {
+      "archivo": "proveedores.csv",
+      "registros": 8001,
+      "repetidas_exactas": 1,
+      "sha256": "406d81d373b9c5e18ce14572620316b46158c65a494ab7d3df26b5f2ab0ed19b"
+    },
+    {
+      "archivo": "recepciones.csv",
+      "registros": 365424,
+      "repetidas_exactas": 300,
+      "sha256": "5b508797ebc95b95506079cda7cd9c98e902451781f52317c8bca7d758318d99"
+    },
+    {
+      "archivo": "usuarios_areas.csv",
+      "registros": 500,
+      "repetidas_exactas": 0,
+      "sha256": "f2e3d6c5c62d2d2ad8caee3721545d49e7c3acc7ae65ec39823b7ffb0395f97b"
+    }
+  ],
+  "total_registros": 1320698,
+  "versiones": {
+    "python": "3.15.2",
+    "duckdb": "2.0.1",
+    "pandas": "3.1.1",
+    "psutil": "7.2.2"
+  },
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "memoria_fisica_bytes": 16989728768,
+  "cpu_logicas": 16,
+  "rss_pico_observado_bytes": 1591775232,
+  "rss_muestreo_ms": 100,
+  "duckdb_threads": 2,
+  "duckdb_memory_limit": "1GB",
+  "tiempos": {
+    "lectura_validacion_s": 3.8904535999754444,
+    "integracion_s": 20.705623099929653,
+    "ranking_s": 11.6924691000022,
+    "total_lectura_hasta_evidencia_s": 42.318847699905746
+  },
+  "codigo_sha256": {
+    "agregar_facturacion.py": "115bc17829aca8f9ba4d8944f6c772daebf230a6493e58d0bf85bd84fc73ea29",
+    "agregar_recepciones.py": "6a387e89c6fe6911791f65f9ef7a4acd18d7e86912339d1e20d4b4728ed328b4",
+    "cadenas_movimientos.py": "179bed12f74067e0e2087cf1dc03e80df4e6197161927ec0ea02a5d723c48a97",
+    "calidad_ordenes.py": "d0485b2349f649667ca476aa34afb11e3e44b7227edba4db5b543e16f45d3708",
+    "calidad_recepciones.py": "198c456e4dcce9b1bdafae4ad2159d9b31e6ab3c98e1ba30cd5a7de7f6551c58",
+    "claves_facturas.py": "1f4ad54ebb61786b2bb93e7a7fe6849010027c98e2d5339f2cdd7e5477d215e9",
+    "claves_movimientos.py": "1fcf601a78413b7a3c468f1e9e86e10d692d8b5bc1d7d313432d818e8bb251f1",
+    "claves_ordenes.py": "b5039928533e10d09d5dbeb59b03a807707003396247cc35bf26cf69f7b00f4a",
+    "claves_posiciones.py": "ddd8bccf58998b0e687f90c57c76852adc90309791d3a2f5f35f03763c18bafc",
+    "comparar_recepciones.py": "a421a290582e8d9c0f805c0d843d7789b49adcc515c73f0fa0fcc978bc259b2e",
+    "conciliar_facturas.py": "3498a66b8a78e631d98684e88f153bcf89db07d81455c2c584800d03f2bf140f",
+    "contexto_netos.py": "82e270c9c6b5cf09ae56d1fff791a07074f6cd095f97092715f3654120852c2e",
+    "contexto_posiciones.py": "6b771188f00856d3eeb04e3269978485aee9ecc59a722a1c961a8337c296bfb1",
+    "ejecutar.py": "e117aff4b3836d8351e5af5865e1bcc276429d735142776fb7fef7ec73966fe9",
+    "enriquecer_detalle.py": "060bcf38f190374c55355c4a167be7ac7854866d56c5747790581132a8ff4664",
+    "fuentes.py": "d990c59fd7780854ce53185c1c5dab097db41cf540fcbf124e0d46676059ed1a",
+    "inspeccionar.py": "61f32a311f5b7fd7ac99b968df4f2f0eb93b0a7bc6a45d51e2b3a08a059d31dd",
+    "integrar_facturacion.py": "2b55071df5a67b4db5b9e48b26762371cb47a0fb7f310511df5fe5fd2d89501e",
+    "perfil_facturas.py": "186dc6c6e78970f3fc81d98c4b5d737907340b9bdb8d072712cc41d4154a78fc",
+    "perfil_importes.py": "b36116ed98ec35e18fdf4dbe0488bbe845c459f873dc0915bc5731fb425b6b98",
+    "perfil_movimientos.py": "0330b0bf95c511a2a6ac9a424ff0082ad7d5c051d20b851dca076f689df804cd",
+    "perfil_posiciones.py": "d69f7219e39bbfdda9a44b61242533e1b2e85b32ea95d760f6410a8f0b6101a3",
+    "perfil_recepciones.py": "2ab40caeefd1be0fc985f7d4e295bfe1725b3a274708476d580e1174410c13be",
+    "preparar_facturacion.py": "7751ae09bcf7db511920df0bf48fc87de561dcf004010526f2686e88ebe85cda",
+    "priorizar.py": "d582b674a88beb821636a84450200120e0a2c80615cfb8d1ffeab687494d47ae",
+    "relaciones_ordenes.py": "b5bacb061e24358b55f7bf88acd42074fa610241303cff1a2bb26c33c004ea1c",
+    "seleccionar_facturas.py": "419550b3715b850177d4a6eab250e6961e0ad24b474ca27244318d31a17fa8e7",
+    "senales_contables.py": "6662c850e3f834cd727d50d59f07ffe9f5389d9bdadf052034d0bee660c3b8f5",
+    "senales_posicion.py": "a773383fc86441bd7053b3c672000b4570c5a2e60b4d6790b77744d85e4e727b"
+  },
+  "auditoria": {
+    "ordenes_proveedor_sin_maestro": 40,
+    "facturas_proveedor_sin_maestro": 23,
+    "ordenes_usuario_sin_maestro": 0,
+    "recepciones_usuario_sin_maestro": 0,
+    "historico_orden_sin_cabecera": 0,
+    "historico_etiqueta_vacia": 1,
+    "historico_positivo_cierre_posterior": 2210
+  },
+  "resultado_sha256": "8c1b162e38eb419b783db7e7eb41b72499572d5d496fefac23b17ecbb0133928",
+  "ordenes": 150000,
+  "niveles": {
+    "MEDIA": 91389,
+    "SIN_ALERTA_OBSERVADA": 35579,
+    "BAJA": 10830,
+    "ALTA": 7867,
+    "DATOS_INSUFICIENTES": 4335
+  },
+  "razones": {
+    "RECIBIDO_NO_CUBIERTO_ANTIGUO": 88436,
+    "SIN_ALERTA_OBSERVADA": 35579,
+    "PENDIENTE_RECEPCION_VENCIDO": 10532,
+    "EXCESO_FACTURADO": 7867,
+    "DATOS_INSUFICIENTES": 4335,
+    "FACTURADO_SOBRE_RECIBIDO_VENCIDO": 2897,
+    "MICRODIFERENCIA": 287,
+    "CADENA_CONTABLE_INCOMPLETA": 54,
+    "PROVEEDOR_SIN_MAESTRO": 11,
+    "RECEPCION_NEGATIVA": 1,
+    "FECHA_ORDEN_NO_UTILIZABLE": 1
+  },
+  "limitaciones": [
+    "Reconstrucción condicionada al snapshot; no historial de estados ni primera disponibilidad.",
+    "Moneda contable atribuida desde factura; no verificada independientemente.",
+    "Unidades consistentes dentro de posición son un supuesto.",
+    "No se usan etiquetas históricas ni riesgo_maestro como predictores.",
+    "Materialidad nominal y puntaje no son provisión ni probabilidad."
+  ]
+}

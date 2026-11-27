@@ -1,0 +1,3170 @@
+{
+  "nota": "Registros originales para auditoría, incluidos futuros; no todos son entradas elegibles del ranking. Ver corte y reglas en ejecucion.json.",
+  "ordenes": [
+    "OC00098382",
+    "OC00030758",
+    "OC00000404",
+    "OC00063888",
+    "OC00019144",
+    "OC00043791",
+    "OC00133388",
+    "OC00068841",
+    "OC00129697",
+    "OC00105267",
+    "OC00000036",
+    "OC00000334",
+    "OC00000445"
+  ],
+  "fuente_orden": [
+    {
+      "id_orden": "OC00098382",
+      "moneda": "COP",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0007037",
+      "id_usuario_solicitante": "U00088",
+      "sociedad": "1000",
+      "posiciones": 4,
+      "posiciones_con_senal": 4,
+      "severidad_posiciones": 3,
+      "posiciones_evaluables": 4,
+      "posiciones_contexto_incierto": 0,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 2,
+      "posiciones_pendientes_vencidas": 1,
+      "f_exceso": 3,
+      "f_recibido": 2,
+      "f_facturado_recibido": 2,
+      "f_entrega": 1,
+      "f_calidad": 0,
+      "valor_posiciones_revision": "5257213659.60",
+      "facturacion_asignada": "7280696615.89",
+      "posicion_evidencia": 30,
+      "razon_posicion": "EXCESO_FACTURADO",
+      "severidad_posicion": 3,
+      "edad_senal_dias": 320.0,
+      "cantidad_pedida_validada": "46.000000",
+      "cantidad_neta": "46.000000",
+      "cantidad_facturada_total": "71.300000",
+      "valor_posicion_validado": "4567189089.64",
+      "importe_facturado": "7079143088.94",
+      "brecha_facturado_pedido": "25.300000",
+      "brecha_importe_facturado": "2511953999.30",
+      "facturas_vinculadas": 2,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 2,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 320.0,
+      "severidad": 3,
+      "razon_principal": "EXCESO_FACTURADO",
+      "familias_independientes": 3,
+      "edad_priorizacion_dias": 320.0,
+      "materialidad_nominal": "5257213659.60",
+      "materialidad_relativa": 0.9990211550370562,
+      "puntaje_prioridad": 100.0,
+      "nivel_prioridad": "ALTA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda COP; estado observado CERRADA. Posición 30: pedida=46.000000, recibida neta=46.000000, facturada base=71.300000; valor posición=4567189089.64, facturado=7079143088.94. Contrastar cantidades, unidad, precio, impuestos y soporte de factura contra la posición. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00030758",
+      "moneda": "USD",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0001186",
+      "id_usuario_solicitante": "U00027",
+      "sociedad": "1000",
+      "posiciones": 2,
+      "posiciones_con_senal": 2,
+      "severidad_posiciones": 3,
+      "posiciones_evaluables": 2,
+      "posiciones_contexto_incierto": 0,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 1,
+      "posiciones_pendientes_vencidas": 1,
+      "f_exceso": 3,
+      "f_recibido": 2,
+      "f_facturado_recibido": 2,
+      "f_entrega": 1,
+      "f_calidad": 0,
+      "valor_posiciones_revision": "1986723.16",
+      "facturacion_asignada": "2182612.59",
+      "posicion_evidencia": 20,
+      "razon_posicion": "EXCESO_FACTURADO",
+      "severidad_posicion": 3,
+      "edad_senal_dias": 238.0,
+      "cantidad_pedida_validada": "49.000000",
+      "cantidad_neta": null,
+      "cantidad_facturada_total": "53.900000",
+      "valor_posicion_validado": "1984193.26",
+      "importe_facturado": "2182612.59",
+      "brecha_facturado_pedido": "4.900000",
+      "brecha_importe_facturado": "198419.33",
+      "facturas_vinculadas": 1,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 1,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 238.0,
+      "severidad": 3,
+      "razon_principal": "EXCESO_FACTURADO",
+      "familias_independientes": 3,
+      "edad_priorizacion_dias": 238.0,
+      "materialidad_nominal": "1986723.16",
+      "materialidad_relativa": 0.9997403946002077,
+      "puntaje_prioridad": 100.0,
+      "nivel_prioridad": "ALTA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda USD; estado observado CERRADA. Posición 20: pedida=49.000000, recibida neta=no disponible, facturada base=53.900000; valor posición=1984193.26, facturado=2182612.59. Contrastar cantidades, unidad, precio, impuestos y soporte de factura contra la posición. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00000404",
+      "moneda": "COP",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0005330",
+      "id_usuario_solicitante": "U00263",
+      "sociedad": "1100",
+      "posiciones": 4,
+      "posiciones_con_senal": 4,
+      "severidad_posiciones": 3,
+      "posiciones_evaluables": 4,
+      "posiciones_contexto_incierto": 0,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 2,
+      "posiciones_pendientes_vencidas": 1,
+      "f_exceso": 3,
+      "f_recibido": 2,
+      "f_facturado_recibido": 2,
+      "f_entrega": 1,
+      "f_calidad": 0,
+      "valor_posiciones_revision": "5839831784.49",
+      "facturacion_asignada": "3016688173.44",
+      "posicion_evidencia": 30,
+      "razon_posicion": "EXCESO_FACTURADO",
+      "severidad_posicion": 3,
+      "edad_senal_dias": 232.0,
+      "cantidad_pedida_validada": "37.000000",
+      "cantidad_neta": "37.000000",
+      "cantidad_facturada_total": "61.670000",
+      "valor_posicion_validado": "69100088.15",
+      "importe_facturado": "115166813.59",
+      "brecha_facturado_pedido": "24.670000",
+      "brecha_importe_facturado": "46066725.44",
+      "facturas_vinculadas": 3,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 3,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 232.0,
+      "severidad": 3,
+      "razon_principal": "EXCESO_FACTURADO",
+      "familias_independientes": 3,
+      "edad_priorizacion_dias": 232.0,
+      "materialidad_nominal": "5839831784.49",
+      "materialidad_relativa": 0.9993208014542839,
+      "puntaje_prioridad": 100.0,
+      "nivel_prioridad": "ALTA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda COP; estado observado CERRADA. Posición 30: pedida=37.000000, recibida neta=37.000000, facturada base=61.670000; valor posición=69100088.15, facturado=115166813.59. Contrastar cantidades, unidad, precio, impuestos y soporte de factura contra la posición. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00063888",
+      "moneda": "COP",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0005245",
+      "id_usuario_solicitante": "U00005",
+      "sociedad": "1000",
+      "posiciones": 3,
+      "posiciones_con_senal": 2,
+      "severidad_posiciones": 3,
+      "posiciones_evaluables": 3,
+      "posiciones_contexto_incierto": 1,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 0,
+      "posiciones_pendientes_vencidas": 1,
+      "f_exceso": 3,
+      "f_recibido": 0,
+      "f_facturado_recibido": 2,
+      "f_entrega": 1,
+      "f_calidad": 0,
+      "valor_posiciones_revision": "7078106050.97",
+      "facturacion_asignada": "255108242.40",
+      "posicion_evidencia": 20,
+      "razon_posicion": "EXCESO_FACTURADO",
+      "severidad_posicion": 3,
+      "edad_senal_dias": 153.0,
+      "cantidad_pedida_validada": "25.000000",
+      "cantidad_neta": "25.000000",
+      "cantidad_facturada_total": "35.410000",
+      "valor_posicion_validado": "85476832.25",
+      "importe_facturado": "121092179.02",
+      "brecha_facturado_pedido": "10.410000",
+      "brecha_importe_facturado": "35615346.77",
+      "facturas_vinculadas": 2,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 2,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 153.0,
+      "severidad": 3,
+      "razon_principal": "EXCESO_FACTURADO",
+      "familias_independientes": 3,
+      "edad_priorizacion_dias": 153.0,
+      "materialidad_nominal": "7078106050.97",
+      "materialidad_relativa": 0.9996404242993268,
+      "puntaje_prioridad": 100.0,
+      "nivel_prioridad": "ALTA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda COP; estado observado CERRADA. Posición 20: pedida=25.000000, recibida neta=25.000000, facturada base=35.410000; valor posición=85476832.25, facturado=121092179.02. Contrastar cantidades, unidad, precio, impuestos y soporte de factura contra la posición. Existe contexto de recepción por aclarar en el catálogo. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00019144",
+      "moneda": "COP",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0005275",
+      "id_usuario_solicitante": "U00045",
+      "sociedad": "1100",
+      "posiciones": 3,
+      "posiciones_con_senal": 3,
+      "severidad_posiciones": 3,
+      "posiciones_evaluables": 3,
+      "posiciones_contexto_incierto": 0,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 1,
+      "posiciones_pendientes_vencidas": 1,
+      "f_exceso": 3,
+      "f_recibido": 2,
+      "f_facturado_recibido": 2,
+      "f_entrega": 1,
+      "f_calidad": 0,
+      "valor_posiciones_revision": "9299378747.38",
+      "facturacion_asignada": "484702777.66",
+      "posicion_evidencia": 20,
+      "razon_posicion": "EXCESO_FACTURADO",
+      "severidad_posicion": 3,
+      "edad_senal_dias": 126.0,
+      "cantidad_pedida_validada": "41.000000",
+      "cantidad_neta": "41.000000",
+      "cantidad_facturada_total": "51.250000",
+      "valor_posicion_validado": "343784997.13",
+      "importe_facturado": "429731246.41",
+      "brecha_facturado_pedido": "10.250000",
+      "brecha_importe_facturado": "85946249.28",
+      "facturas_vinculadas": 2,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 2,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 126.0,
+      "severidad": 3,
+      "razon_principal": "EXCESO_FACTURADO",
+      "familias_independientes": 3,
+      "edad_priorizacion_dias": 126.0,
+      "materialidad_nominal": "9299378747.38",
+      "materialidad_relativa": 0.9998801414331089,
+      "puntaje_prioridad": 100.0,
+      "nivel_prioridad": "ALTA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda COP; estado observado CERRADA. Posición 20: pedida=41.000000, recibida neta=41.000000, facturada base=51.250000; valor posición=343784997.13, facturado=429731246.41. Contrastar cantidades, unidad, precio, impuestos y soporte de factura contra la posición. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00043791",
+      "moneda": "COP",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0007579",
+      "id_usuario_solicitante": "U00266",
+      "sociedad": "1000",
+      "posiciones": 3,
+      "posiciones_con_senal": 3,
+      "severidad_posiciones": 3,
+      "posiciones_evaluables": 3,
+      "posiciones_contexto_incierto": 0,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 2,
+      "posiciones_pendientes_vencidas": 0,
+      "f_exceso": 3,
+      "f_recibido": 2,
+      "f_facturado_recibido": 2,
+      "f_entrega": 0,
+      "f_calidad": 0,
+      "valor_posiciones_revision": "7281065228.52",
+      "facturacion_asignada": "53242318.10",
+      "posicion_evidencia": 30,
+      "razon_posicion": "EXCESO_FACTURADO",
+      "severidad_posicion": 3,
+      "edad_senal_dias": 286.0,
+      "cantidad_pedida_validada": "15.000000",
+      "cantidad_neta": "15.000000",
+      "cantidad_facturada_total": "18.750000",
+      "valor_posicion_validado": "26509727.10",
+      "importe_facturado": "33137158.88",
+      "brecha_facturado_pedido": "3.750000",
+      "brecha_importe_facturado": "6627431.78",
+      "facturas_vinculadas": 2,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 2,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 286.0,
+      "severidad": 3,
+      "razon_principal": "EXCESO_FACTURADO",
+      "familias_independientes": 2,
+      "edad_priorizacion_dias": 286.0,
+      "materialidad_nominal": "7281065228.52",
+      "materialidad_relativa": 0.9997303182244951,
+      "puntaje_prioridad": 100.0,
+      "nivel_prioridad": "ALTA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda COP; estado observado CERRADA. Posición 30: pedida=15.000000, recibida neta=15.000000, facturada base=18.750000; valor posición=26509727.10, facturado=33137158.88. Contrastar cantidades, unidad, precio, impuestos y soporte de factura contra la posición. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00133388",
+      "moneda": "COP",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0005214",
+      "id_usuario_solicitante": "U00301",
+      "sociedad": "1000",
+      "posiciones": 3,
+      "posiciones_con_senal": 3,
+      "severidad_posiciones": 3,
+      "posiciones_evaluables": 3,
+      "posiciones_contexto_incierto": 0,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 2,
+      "posiciones_pendientes_vencidas": 0,
+      "f_exceso": 3,
+      "f_recibido": 2,
+      "f_facturado_recibido": 2,
+      "f_entrega": 0,
+      "f_calidad": 0,
+      "valor_posiciones_revision": "6466637192.61",
+      "facturacion_asignada": "3866180424.13",
+      "posicion_evidencia": 30,
+      "razon_posicion": "EXCESO_FACTURADO",
+      "severidad_posicion": 3,
+      "edad_senal_dias": 272.0,
+      "cantidad_pedida_validada": "19.000000",
+      "cantidad_neta": "19.000000",
+      "cantidad_facturada_total": "23.750000",
+      "valor_posicion_validado": "142930847.61",
+      "importe_facturado": "178663559.51",
+      "brecha_facturado_pedido": "4.750000",
+      "brecha_importe_facturado": "35732711.90",
+      "facturas_vinculadas": 2,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 2,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 272.0,
+      "severidad": 3,
+      "razon_principal": "EXCESO_FACTURADO",
+      "familias_independientes": 2,
+      "edad_priorizacion_dias": 272.0,
+      "materialidad_nominal": "6466637192.61",
+      "materialidad_relativa": 0.9995405421602509,
+      "puntaje_prioridad": 100.0,
+      "nivel_prioridad": "ALTA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda COP; estado observado CERRADA. Posición 30: pedida=19.000000, recibida neta=19.000000, facturada base=23.750000; valor posición=142930847.61, facturado=178663559.51. Contrastar cantidades, unidad, precio, impuestos y soporte de factura contra la posición. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00068841",
+      "moneda": "COP",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0000617",
+      "id_usuario_solicitante": "U00298",
+      "sociedad": "1000",
+      "posiciones": 3,
+      "posiciones_con_senal": 3,
+      "severidad_posiciones": 3,
+      "posiciones_evaluables": 3,
+      "posiciones_contexto_incierto": 0,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 1,
+      "posiciones_pendientes_vencidas": 1,
+      "f_exceso": 3,
+      "f_recibido": 2,
+      "f_facturado_recibido": 2,
+      "f_entrega": 1,
+      "f_calidad": 0,
+      "valor_posiciones_revision": "3795396409.43",
+      "facturacion_asignada": "4898183534.07",
+      "posicion_evidencia": 10,
+      "razon_posicion": "EXCESO_FACTURADO",
+      "severidad_posicion": 3,
+      "edad_senal_dias": 308.0,
+      "cantidad_pedida_validada": "50.000000",
+      "cantidad_neta": "50.000000",
+      "cantidad_facturada_total": "66.670000",
+      "valor_posicion_validado": "3602901705.50",
+      "importe_facturado": "4803868940.67",
+      "brecha_facturado_pedido": "16.670000",
+      "brecha_importe_facturado": "1200967235.17",
+      "facturas_vinculadas": 2,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 2,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 308.0,
+      "severidad": 3,
+      "razon_principal": "EXCESO_FACTURADO",
+      "familias_independientes": 3,
+      "edad_priorizacion_dias": 308.0,
+      "materialidad_nominal": "3795396409.43",
+      "materialidad_relativa": 0.9970734533250765,
+      "puntaje_prioridad": 99.99,
+      "nivel_prioridad": "ALTA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda COP; estado observado CERRADA. Posición 10: pedida=50.000000, recibida neta=50.000000, facturada base=66.670000; valor posición=3602901705.50, facturado=4803868940.67. Contrastar cantidades, unidad, precio, impuestos y soporte de factura contra la posición. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00129697",
+      "moneda": "COP",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0007297",
+      "id_usuario_solicitante": "U00263",
+      "sociedad": "1000",
+      "posiciones": 4,
+      "posiciones_con_senal": 4,
+      "severidad_posiciones": 3,
+      "posiciones_evaluables": 4,
+      "posiciones_contexto_incierto": 0,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 3,
+      "posiciones_pendientes_vencidas": 1,
+      "f_exceso": 3,
+      "f_recibido": 2,
+      "f_facturado_recibido": 2,
+      "f_entrega": 1,
+      "f_calidad": 0,
+      "valor_posiciones_revision": "4237215150.30",
+      "facturacion_asignada": "125192299.06",
+      "posicion_evidencia": 10,
+      "razon_posicion": "EXCESO_FACTURADO",
+      "severidad_posicion": 3,
+      "edad_senal_dias": 224.0,
+      "cantidad_pedida_validada": "48.000000",
+      "cantidad_neta": null,
+      "cantidad_facturada_total": "52.800000",
+      "valor_posicion_validado": "113811180.96",
+      "importe_facturado": "125192299.06",
+      "brecha_facturado_pedido": "4.800000",
+      "brecha_importe_facturado": "11381118.10",
+      "facturas_vinculadas": 1,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 1,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 224.0,
+      "severidad": 3,
+      "razon_principal": "EXCESO_FACTURADO",
+      "familias_independientes": 3,
+      "edad_priorizacion_dias": 224.0,
+      "materialidad_nominal": "4237215150.30",
+      "materialidad_relativa": 0.9979224515072215,
+      "puntaje_prioridad": 99.99,
+      "nivel_prioridad": "ALTA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda COP; estado observado CERRADA. Posición 10: pedida=48.000000, recibida neta=no disponible, facturada base=52.800000; valor posición=113811180.96, facturado=125192299.06. Contrastar cantidades, unidad, precio, impuestos y soporte de factura contra la posición. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00105267",
+      "moneda": "COP",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0006120",
+      "id_usuario_solicitante": "U00234",
+      "sociedad": "1100",
+      "posiciones": 4,
+      "posiciones_con_senal": 4,
+      "severidad_posiciones": 3,
+      "posiciones_evaluables": 4,
+      "posiciones_contexto_incierto": 0,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 2,
+      "posiciones_pendientes_vencidas": 1,
+      "f_exceso": 3,
+      "f_recibido": 2,
+      "f_facturado_recibido": 2,
+      "f_entrega": 1,
+      "f_calidad": 0,
+      "valor_posiciones_revision": "4181198527.87",
+      "facturacion_asignada": "330697116.18",
+      "posicion_evidencia": 20,
+      "razon_posicion": "EXCESO_FACTURADO",
+      "severidad_posicion": 3,
+      "edad_senal_dias": 210.0,
+      "cantidad_pedida_validada": "27.000000",
+      "cantidad_neta": "27.000000",
+      "cantidad_facturada_total": "54.000000",
+      "valor_posicion_validado": "165348558.09",
+      "importe_facturado": "330697116.18",
+      "brecha_facturado_pedido": "27.000000",
+      "brecha_importe_facturado": "165348558.09",
+      "facturas_vinculadas": 1,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 1,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 210.0,
+      "severidad": 3,
+      "razon_principal": "EXCESO_FACTURADO",
+      "familias_independientes": 3,
+      "edad_priorizacion_dias": 210.0,
+      "materialidad_nominal": "4181198527.87",
+      "materialidad_relativa": 0.9977726282986077,
+      "puntaje_prioridad": 99.99,
+      "nivel_prioridad": "ALTA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda COP; estado observado CERRADA. Posición 20: pedida=27.000000, recibida neta=27.000000, facturada base=54.000000; valor posición=165348558.09, facturado=330697116.18. Contrastar cantidades, unidad, precio, impuestos y soporte de factura contra la posición. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00000036",
+      "moneda": "USD",
+      "estado_orden_observado": "ABIERTA",
+      "id_proveedor": "P0003957",
+      "id_usuario_solicitante": "U00482",
+      "sociedad": "1200",
+      "posiciones": 4,
+      "posiciones_con_senal": 4,
+      "severidad_posiciones": 2,
+      "posiciones_evaluables": 3,
+      "posiciones_contexto_incierto": 0,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 2,
+      "posiciones_pendientes_vencidas": 1,
+      "f_exceso": 0,
+      "f_recibido": 2,
+      "f_facturado_recibido": 0,
+      "f_entrega": 1,
+      "f_calidad": 2,
+      "valor_posiciones_revision": "100030.77",
+      "facturacion_asignada": null,
+      "posicion_evidencia": 10,
+      "razon_posicion": "RECEPCION_NEGATIVA",
+      "severidad_posicion": 2,
+      "edad_senal_dias": 265.0,
+      "cantidad_pedida_validada": "26.000000",
+      "cantidad_neta": "-2.000000",
+      "cantidad_facturada_total": null,
+      "valor_posicion_validado": "32896.76",
+      "importe_facturado": null,
+      "brecha_facturado_pedido": null,
+      "brecha_importe_facturado": null,
+      "facturas_vinculadas": 0,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 0,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 265.0,
+      "severidad": 2,
+      "razon_principal": "RECEPCION_NEGATIVA",
+      "familias_independientes": 3,
+      "edad_priorizacion_dias": 265.0,
+      "materialidad_nominal": "100030.77",
+      "materialidad_relativa": 0.6196780893042575,
+      "puntaje_prioridad": 68.1,
+      "nivel_prioridad": "MEDIA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda USD; estado observado ABIERTA. Posición 10: pedida=26.000000, recibida neta=-2.000000, facturada base=no disponible; valor posición=32896.76, facturado=no disponible. Revisar soporte de devolución o corrección; no interpretar el neto negativo como pendiente físico. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00000334",
+      "moneda": "COP",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0002512",
+      "id_usuario_solicitante": "U00028",
+      "sociedad": "1000",
+      "posiciones": 3,
+      "posiciones_con_senal": 3,
+      "severidad_posiciones": 2,
+      "posiciones_evaluables": 0,
+      "posiciones_contexto_incierto": 3,
+      "posiciones_fecha_no_utilizable": 3,
+      "posiciones_recibidas_no_cubiertas": 0,
+      "posiciones_pendientes_vencidas": 0,
+      "f_exceso": 0,
+      "f_recibido": 0,
+      "f_facturado_recibido": 0,
+      "f_entrega": 0,
+      "f_calidad": 2,
+      "valor_posiciones_revision": null,
+      "facturacion_asignada": null,
+      "posicion_evidencia": 20,
+      "razon_posicion": "FECHA_ORDEN_NO_UTILIZABLE",
+      "severidad_posicion": 2,
+      "edad_senal_dias": NaN,
+      "cantidad_pedida_validada": "34.000000",
+      "cantidad_neta": "34.000000",
+      "cantidad_facturada_total": null,
+      "valor_posicion_validado": "920598633.26",
+      "importe_facturado": null,
+      "brecha_facturado_pedido": null,
+      "brecha_importe_facturado": null,
+      "facturas_vinculadas": 0,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 0,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": NaN,
+      "severidad": 2,
+      "razon_principal": "FECHA_ORDEN_NO_UTILIZABLE",
+      "familias_independientes": 1,
+      "edad_priorizacion_dias": NaN,
+      "materialidad_nominal": null,
+      "materialidad_relativa": 0.0,
+      "puntaje_prioridad": 60.0,
+      "nivel_prioridad": "MEDIA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda COP; estado observado CERRADA. Posición 20: pedida=34.000000, recibida neta=34.000000, facturada base=no disponible; valor posición=920598633.26, facturado=no disponible. Corregir la fecha contra el documento original antes de interpretar antigüedad. Existe contexto de recepción por aclarar en el catálogo. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    },
+    {
+      "id_orden": "OC00000445",
+      "moneda": "USD",
+      "estado_orden_observado": "CERRADA",
+      "id_proveedor": "P0001073",
+      "id_usuario_solicitante": "U00307",
+      "sociedad": "1100",
+      "posiciones": 4,
+      "posiciones_con_senal": 0,
+      "severidad_posiciones": 0,
+      "posiciones_evaluables": 3,
+      "posiciones_contexto_incierto": 0,
+      "posiciones_fecha_no_utilizable": 0,
+      "posiciones_recibidas_no_cubiertas": 1,
+      "posiciones_pendientes_vencidas": 0,
+      "f_exceso": 0,
+      "f_recibido": 0,
+      "f_facturado_recibido": 0,
+      "f_entrega": 0,
+      "f_calidad": 0,
+      "valor_posiciones_revision": null,
+      "facturacion_asignada": null,
+      "posicion_evidencia": 30,
+      "razon_posicion": "SIN_ALERTA_OBSERVADA",
+      "severidad_posicion": 0,
+      "edad_senal_dias": 40.0,
+      "cantidad_pedida_validada": "37.000000",
+      "cantidad_neta": "37.000000",
+      "cantidad_facturada_total": null,
+      "valor_posicion_validado": "260828.17",
+      "importe_facturado": null,
+      "brecha_facturado_pedido": null,
+      "brecha_importe_facturado": null,
+      "facturas_vinculadas": 0,
+      "facturas_compartidas_en_base": 0,
+      "facturas_con_asignacion_incompleta": 0,
+      "facturas_sin_movimientos_disponibles": 0,
+      "facturas_con_excepcion_contable": 0,
+      "facturas_con_cadena_incompleta": 0,
+      "facturas_con_neto_apto": 0,
+      "proveedor_sin_maestro": false,
+      "edad_orden_dias": 40.0,
+      "severidad": 0,
+      "razon_principal": "SIN_ALERTA_OBSERVADA",
+      "familias_independientes": 0,
+      "edad_priorizacion_dias": 40.0,
+      "materialidad_nominal": null,
+      "materialidad_relativa": 0.0,
+      "puntaje_prioridad": 0.0,
+      "nivel_prioridad": "SIN_ALERTA_OBSERVADA",
+      "explicacion_para_negocio": "Corte 2026-11-30; moneda USD; estado observado CERRADA. Mantener los controles habituales; no equivale a probabilidad de incidencia cero. Base condicionada por estados observados y disponibilidad técnica; no es una provisión ni probabilidad.",
+      "fecha_generacion": "2026-11-27T15:20:13.217402+00:00"
+    }
+  ],
+  "registros": {
+    "ordenes_compra.csv": [
+      {
+        "registro_datos": 36,
+        "linea_fisica_fin": 37,
+        "valores": {
+          "id_orden": "OC00000036",
+          "fecha_orden": "2026-03-10",
+          "id_proveedor": "P0003957",
+          "id_usuario_solicitante": "U00482",
+          "moneda": "USD",
+          "estado_orden": "ABIERTA",
+          "sociedad": "1200"
+        }
+      },
+      {
+        "registro_datos": 334,
+        "linea_fisica_fin": 335,
+        "valores": {
+          "id_orden": "OC00000334",
+          "fecha_orden": "2026-13-05",
+          "id_proveedor": "P0002512",
+          "id_usuario_solicitante": "U00028",
+          "moneda": "COP",
+          "estado_orden": "CERRADA",
+          "sociedad": "1000"
+        }
+      },
+      {
+        "registro_datos": 404,
+        "linea_fisica_fin": 405,
+        "valores": {
+          "id_orden": "OC00000404",
+          "fecha_orden": "2026-04-12",
+          "id_proveedor": "P0005330",
+          "id_usuario_solicitante": "U00263",
+          "moneda": "COP",
+          "estado_orden": "CERRADA",
+          "sociedad": "1100"
+        }
+      },
+      {
+        "registro_datos": 445,
+        "linea_fisica_fin": 446,
+        "valores": {
+          "id_orden": " OC00000445",
+          "fecha_orden": "2026-10-21",
+          "id_proveedor": "P0001073",
+          "id_usuario_solicitante": "U00307",
+          "moneda": "USD",
+          "estado_orden": "CERRADA",
+          "sociedad": "1100"
+        }
+      },
+      {
+        "registro_datos": 19144,
+        "linea_fisica_fin": 19145,
+        "valores": {
+          "id_orden": "OC00019144",
+          "fecha_orden": "2026-07-27",
+          "id_proveedor": "P0005275",
+          "id_usuario_solicitante": "U00045",
+          "moneda": "COP",
+          "estado_orden": "CERRADA",
+          "sociedad": "1100"
+        }
+      },
+      {
+        "registro_datos": 30758,
+        "linea_fisica_fin": 30759,
+        "valores": {
+          "id_orden": "OC00030758",
+          "fecha_orden": "2026-04-06",
+          "id_proveedor": "P0001186",
+          "id_usuario_solicitante": "U00027",
+          "moneda": "USD",
+          "estado_orden": "CERRADA",
+          "sociedad": "1000"
+        }
+      },
+      {
+        "registro_datos": 43791,
+        "linea_fisica_fin": 43792,
+        "valores": {
+          "id_orden": "OC00043791",
+          "fecha_orden": "2026-02-17",
+          "id_proveedor": "P0007579",
+          "id_usuario_solicitante": "U00266",
+          "moneda": "COP",
+          "estado_orden": "CERRADA",
+          "sociedad": "1000"
+        }
+      },
+      {
+        "registro_datos": 63888,
+        "linea_fisica_fin": 63889,
+        "valores": {
+          "id_orden": "OC00063888",
+          "fecha_orden": "2026-06-30",
+          "id_proveedor": "P0005245",
+          "id_usuario_solicitante": "U00005",
+          "moneda": "COP",
+          "estado_orden": "CERRADA",
+          "sociedad": "1000"
+        }
+      },
+      {
+        "registro_datos": 68841,
+        "linea_fisica_fin": 68842,
+        "valores": {
+          "id_orden": "OC00068841",
+          "fecha_orden": "2026-01-26",
+          "id_proveedor": "P0000617",
+          "id_usuario_solicitante": "U00298",
+          "moneda": "COP",
+          "estado_orden": "CERRADA",
+          "sociedad": "1000"
+        }
+      },
+      {
+        "registro_datos": 98382,
+        "linea_fisica_fin": 98383,
+        "valores": {
+          "id_orden": "OC00098382",
+          "fecha_orden": "2026-01-14",
+          "id_proveedor": "P0007037",
+          "id_usuario_solicitante": "U00088",
+          "moneda": "COP",
+          "estado_orden": "CERRADA",
+          "sociedad": "1000"
+        }
+      },
+      {
+        "registro_datos": 105267,
+        "linea_fisica_fin": 105268,
+        "valores": {
+          "id_orden": "OC00105267",
+          "fecha_orden": "2026-05-04",
+          "id_proveedor": "P0006120",
+          "id_usuario_solicitante": "U00234",
+          "moneda": "COP",
+          "estado_orden": "CERRADA",
+          "sociedad": "1100"
+        }
+      },
+      {
+        "registro_datos": 129697,
+        "linea_fisica_fin": 129698,
+        "valores": {
+          "id_orden": "OC00129697",
+          "fecha_orden": "2026-04-20",
+          "id_proveedor": "P0007297",
+          "id_usuario_solicitante": "U00263",
+          "moneda": "COP",
+          "estado_orden": "CERRADA",
+          "sociedad": "1000"
+        }
+      },
+      {
+        "registro_datos": 133388,
+        "linea_fisica_fin": 133389,
+        "valores": {
+          "id_orden": "OC00133388",
+          "fecha_orden": "2026-03-03",
+          "id_proveedor": "P0005214",
+          "id_usuario_solicitante": "U00301",
+          "moneda": "COP",
+          "estado_orden": "CERRADA",
+          "sociedad": "1000"
+        }
+      }
+    ],
+    "posiciones_orden.csv": [
+      {
+        "registro_datos": 95,
+        "linea_fisica_fin": 96,
+        "valores": {
+          "id_orden": "OC00000036",
+          "posicion": "10",
+          "cuenta_contable": "520100",
+          "cantidad_pedida": "26",
+          "valor_unitario": "1265.26",
+          "valor_posicion": "32896.76",
+          "centro_costo": "CC016",
+          "fecha_entrega_prevista": "2026-04-15"
+        }
+      },
+      {
+        "registro_datos": 96,
+        "linea_fisica_fin": 97,
+        "valores": {
+          "id_orden": "OC00000036",
+          "posicion": "20",
+          "cuenta_contable": "510100",
+          "cantidad_pedida": "15",
+          "valor_unitario": "921.31",
+          "valor_posicion": "13819.65",
+          "centro_costo": "CC067",
+          "fecha_entrega_prevista": "2026-05-13"
+        }
+      },
+      {
+        "registro_datos": 97,
+        "linea_fisica_fin": 98,
+        "valores": {
+          "id_orden": "OC00000036",
+          "posicion": "30",
+          "cuenta_contable": "510200",
+          "cantidad_pedida": "7",
+          "valor_unitario": "660.86",
+          "valor_posicion": "4626.02",
+          "centro_costo": "CC066",
+          "fecha_entrega_prevista": "2026-04-27"
+        }
+      },
+      {
+        "registro_datos": 98,
+        "linea_fisica_fin": 99,
+        "valores": {
+          "id_orden": "OC00000036",
+          "posicion": "40",
+          "cuenta_contable": "510300",
+          "cantidad_pedida": "17",
+          "valor_unitario": "2864.02",
+          "valor_posicion": "48688.34",
+          "centro_costo": "CC005",
+          "fecha_entrega_prevista": "2026-05-13"
+        }
+      },
+      {
+        "registro_datos": 887,
+        "linea_fisica_fin": 888,
+        "valores": {
+          "id_orden": "OC00000334",
+          "posicion": "10",
+          "cuenta_contable": "140100",
+          "cantidad_pedida": "49",
+          "valor_unitario": "6630109.59",
+          "valor_posicion": "324875369.91",
+          "centro_costo": "CC014",
+          "fecha_entrega_prevista": "2026-07-24"
+        }
+      },
+      {
+        "registro_datos": 888,
+        "linea_fisica_fin": 889,
+        "valores": {
+          "id_orden": "OC00000334",
+          "posicion": "20",
+          "cuenta_contable": "140100",
+          "cantidad_pedida": "34",
+          "valor_unitario": "27076430.39",
+          "valor_posicion": "920598633.26",
+          "centro_costo": "CC075",
+          "fecha_entrega_prevista": "2026-07-25"
+        }
+      },
+      {
+        "registro_datos": 889,
+        "linea_fisica_fin": 890,
+        "valores": {
+          "id_orden": "OC00000334",
+          "posicion": "30",
+          "cuenta_contable": "150100",
+          "cantidad_pedida": "46",
+          "valor_unitario": "10483877.09",
+          "valor_posicion": "482258346.14",
+          "centro_costo": "CC042",
+          "fecha_entrega_prevista": "2026-09-13"
+        }
+      },
+      {
+        "registro_datos": 1062,
+        "linea_fisica_fin": 1063,
+        "valores": {
+          "id_orden": "OC00000404",
+          "posicion": "10",
+          "cuenta_contable": "510400",
+          "cantidad_pedida": "1",
+          "valor_unitario": "7778603.69",
+          "valor_posicion": "7778603.69",
+          "centro_costo": "CC019",
+          "fecha_entrega_prevista": "2026-05-27"
+        }
+      },
+      {
+        "registro_datos": 1063,
+        "linea_fisica_fin": 1064,
+        "valores": {
+          "id_orden": "OC00000404",
+          "posicion": "20",
+          "cuenta_contable": "510100",
+          "cantidad_pedida": "37",
+          "valor_unitario": "1625255.15",
+          "valor_posicion": "60134440.55",
+          "centro_costo": "CC070",
+          "fecha_entrega_prevista": "2026-05-08"
+        }
+      },
+      {
+        "registro_datos": 1064,
+        "linea_fisica_fin": 1065,
+        "valores": {
+          "id_orden": "OC00000404",
+          "posicion": "30",
+          "cuenta_contable": "510200",
+          "cantidad_pedida": "37",
+          "valor_unitario": "1867569.95",
+          "valor_posicion": "69100088.15",
+          "centro_costo": "CC059",
+          "fecha_entrega_prevista": "2026-05-18"
+        }
+      },
+      {
+        "registro_datos": 1065,
+        "linea_fisica_fin": 1066,
+        "valores": {
+          "id_orden": "OC00000404",
+          "posicion": "40",
+          "cuenta_contable": "510200",
+          "cantidad_pedida": "45",
+          "valor_unitario": "126729303.38",
+          "valor_posicion": "5702818652.1",
+          "centro_costo": "CC064",
+          "fecha_entrega_prevista": "2026-05-16"
+        }
+      },
+      {
+        "registro_datos": 1169,
+        "linea_fisica_fin": 1170,
+        "valores": {
+          "id_orden": "OC00000445",
+          "posicion": "10",
+          "cuenta_contable": "510400",
+          "cantidad_pedida": "6",
+          "valor_unitario": "1174.35",
+          "valor_posicion": "7046.1",
+          "centro_costo": "CC008",
+          "fecha_entrega_prevista": "2026-12-21"
+        }
+      },
+      {
+        "registro_datos": 1170,
+        "linea_fisica_fin": 1171,
+        "valores": {
+          "id_orden": "OC00000445",
+          "posicion": "20",
+          "cuenta_contable": "150100",
+          "cantidad_pedida": "38",
+          "valor_unitario": "5946.32",
+          "valor_posicion": "225960.16",
+          "centro_costo": "CC073",
+          "fecha_entrega_prevista": "2026-12-04"
+        }
+      },
+      {
+        "registro_datos": 1171,
+        "linea_fisica_fin": 1172,
+        "valores": {
+          "id_orden": "OC00000445",
+          "posicion": "30",
+          "cuenta_contable": "510100",
+          "cantidad_pedida": "37",
+          "valor_unitario": "7049.41",
+          "valor_posicion": "260828.17",
+          "centro_costo": "CC040",
+          "fecha_entrega_prevista": "2026-12-10"
+        }
+      },
+      {
+        "registro_datos": 1172,
+        "linea_fisica_fin": 1173,
+        "valores": {
+          "id_orden": "OC00000445",
+          "posicion": "40",
+          "cuenta_contable": "510500",
+          "cantidad_pedida": "43",
+          "valor_unitario": "806.19",
+          "valor_posicion": "34666.17",
+          "centro_costo": "CC035",
+          "fecha_entrega_prevista": "2026-12-04"
+        }
+      },
+      {
+        "registro_datos": 48803,
+        "linea_fisica_fin": 48804,
+        "valores": {
+          "id_orden": "OC00019144",
+          "posicion": "10",
+          "cuenta_contable": "510100",
+          "cantidad_pedida": "41",
+          "valor_unitario": "215747577.75",
+          "valor_posicion": "8845650687.75",
+          "centro_costo": "CC072",
+          "fecha_entrega_prevista": "2026-08-28"
+        }
+      },
+      {
+        "registro_datos": 48804,
+        "linea_fisica_fin": 48805,
+        "valores": {
+          "id_orden": "OC00019144",
+          "posicion": "20",
+          "cuenta_contable": "510300",
+          "cantidad_pedida": "41",
+          "valor_unitario": "8384999.93",
+          "valor_posicion": "343784997.13",
+          "centro_costo": "CC054",
+          "fecha_entrega_prevista": "2026-09-29"
+        }
+      },
+      {
+        "registro_datos": 48805,
+        "linea_fisica_fin": 48806,
+        "valores": {
+          "id_orden": "OC00019144",
+          "posicion": "30",
+          "cuenta_contable": "510400",
+          "cantidad_pedida": "50",
+          "valor_unitario": "2198861.25",
+          "valor_posicion": "109943062.5",
+          "centro_costo": "CC040",
+          "fecha_entrega_prevista": "2026-08-09"
+        }
+      },
+      {
+        "registro_datos": 78518,
+        "linea_fisica_fin": 78519,
+        "valores": {
+          "id_orden": "OC00030758",
+          "posicion": "10",
+          "cuenta_contable": "510500",
+          "cantidad_pedida": "5",
+          "valor_unitario": "505.98",
+          "valor_posicion": "2529.9",
+          "centro_costo": "CC034",
+          "fecha_entrega_prevista": "2026-04-11"
+        }
+      },
+      {
+        "registro_datos": 78519,
+        "linea_fisica_fin": 78520,
+        "valores": {
+          "id_orden": "OC00030758",
+          "posicion": "20",
+          "cuenta_contable": "510300",
+          "cantidad_pedida": "49",
+          "valor_unitario": "40493.74",
+          "valor_posicion": "1984193.26",
+          "centro_costo": "CC019",
+          "fecha_entrega_prevista": "2026-04-17"
+        }
+      },
+      {
+        "registro_datos": 112028,
+        "linea_fisica_fin": 112029,
+        "valores": {
+          "id_orden": "OC00043791",
+          "posicion": "10",
+          "cuenta_contable": "520100",
+          "cantidad_pedida": "6",
+          "valor_unitario": "6701719.74",
+          "valor_posicion": "40210318.44",
+          "centro_costo": "CC012",
+          "fecha_entrega_prevista": "2026-02-22"
+        }
+      },
+      {
+        "registro_datos": 112029,
+        "linea_fisica_fin": 112030,
+        "valores": {
+          "id_orden": "OC00043791",
+          "posicion": "20",
+          "cuenta_contable": "510100",
+          "cantidad_pedida": "39",
+          "valor_unitario": "184983209.82",
+          "valor_posicion": "7214345182.98",
+          "centro_costo": "CC057",
+          "fecha_entrega_prevista": "2026-04-21"
+        }
+      },
+      {
+        "registro_datos": 112030,
+        "linea_fisica_fin": 112031,
+        "valores": {
+          "id_orden": "OC00043791",
+          "posicion": "30",
+          "cuenta_contable": "510100",
+          "cantidad_pedida": "15",
+          "valor_unitario": "1767315.14",
+          "valor_posicion": "26509727.1",
+          "centro_costo": "CC048",
+          "fecha_entrega_prevista": "2026-03-20"
+        }
+      },
+      {
+        "registro_datos": 163437,
+        "linea_fisica_fin": 163438,
+        "valores": {
+          "id_orden": "OC00063888",
+          "posicion": "10",
+          "cuenta_contable": "510500",
+          "cantidad_pedida": "48",
+          "valor_unitario": "145679775.39",
+          "valor_posicion": "6992629218.72",
+          "centro_costo": "CC012",
+          "fecha_entrega_prevista": "2026-07-16"
+        }
+      },
+      {
+        "registro_datos": 163438,
+        "linea_fisica_fin": 163439,
+        "valores": {
+          "id_orden": "OC00063888",
+          "posicion": "20",
+          "cuenta_contable": "510100",
+          "cantidad_pedida": "25",
+          "valor_unitario": "3419073.29",
+          "valor_posicion": "85476832.25",
+          "centro_costo": "CC064",
+          "fecha_entrega_prevista": "2026-08-22"
+        }
+      },
+      {
+        "registro_datos": 163439,
+        "linea_fisica_fin": 163440,
+        "valores": {
+          "id_orden": "OC00063888",
+          "posicion": "30",
+          "cuenta_contable": "140100",
+          "cantidad_pedida": "15",
+          "valor_unitario": "17868808.45",
+          "valor_posicion": "268032126.75",
+          "centro_costo": "CC024",
+          "fecha_entrega_prevista": "2026-08-06"
+        }
+      },
+      {
+        "registro_datos": 176036,
+        "linea_fisica_fin": 176037,
+        "valores": {
+          "id_orden": "OC00068841",
+          "posicion": "10",
+          "cuenta_contable": "510300",
+          "cantidad_pedida": "50",
+          "valor_unitario": "72058034.11",
+          "valor_posicion": "3602901705.5",
+          "centro_costo": "CC054",
+          "fecha_entrega_prevista": "2026-02-12"
+        }
+      },
+      {
+        "registro_datos": 176037,
+        "linea_fisica_fin": 176038,
+        "valores": {
+          "id_orden": "OC00068841",
+          "posicion": "20",
+          "cuenta_contable": "510100",
+          "cantidad_pedida": "3",
+          "valor_unitario": "17007604.61",
+          "valor_posicion": "51022813.83",
+          "centro_costo": "CC029",
+          "fecha_entrega_prevista": "2026-02-06"
+        }
+      },
+      {
+        "registro_datos": 176038,
+        "linea_fisica_fin": 176039,
+        "valores": {
+          "id_orden": "OC00068841",
+          "posicion": "30",
+          "cuenta_contable": "510200",
+          "cantidad_pedida": "45",
+          "valor_unitario": "3143819.78",
+          "valor_posicion": "141471890.1",
+          "centro_costo": "CC043",
+          "fecha_entrega_prevista": "2026-02-18"
+        }
+      },
+      {
+        "registro_datos": 251456,
+        "linea_fisica_fin": 251457,
+        "valores": {
+          "id_orden": "OC00098382",
+          "posicion": "10",
+          "cuenta_contable": "510300",
+          "cantidad_pedida": "36",
+          "valor_unitario": "2371221.92",
+          "valor_posicion": "85363989.12",
+          "centro_costo": "CC043",
+          "fecha_entrega_prevista": "2026-02-04"
+        }
+      },
+      {
+        "registro_datos": 251457,
+        "linea_fisica_fin": 251458,
+        "valores": {
+          "id_orden": "OC00098382",
+          "posicion": "20",
+          "cuenta_contable": "510500",
+          "cantidad_pedida": "48",
+          "valor_unitario": "11616947.33",
+          "valor_posicion": "557613471.84",
+          "centro_costo": "CC046",
+          "fecha_entrega_prevista": "2026-03-08"
+        }
+      },
+      {
+        "registro_datos": 251458,
+        "linea_fisica_fin": 251459,
+        "valores": {
+          "id_orden": "OC00098382",
+          "posicion": "30",
+          "cuenta_contable": "510300",
+          "cantidad_pedida": "46",
+          "valor_unitario": "99286719.34",
+          "valor_posicion": "4567189089.64",
+          "centro_costo": "CC026",
+          "fecha_entrega_prevista": "2026-02-22"
+        }
+      },
+      {
+        "registro_datos": 251459,
+        "linea_fisica_fin": 251460,
+        "valores": {
+          "id_orden": "OC00098382",
+          "posicion": "40",
+          "cuenta_contable": "510100",
+          "cantidad_pedida": "50",
+          "valor_unitario": "940942.18",
+          "valor_posicion": "47047109.0",
+          "centro_costo": "CC027",
+          "fecha_entrega_prevista": "2026-01-29"
+        }
+      },
+      {
+        "registro_datos": 269084,
+        "linea_fisica_fin": 269085,
+        "valores": {
+          "id_orden": "OC00105267",
+          "posicion": "10",
+          "cuenta_contable": "510300",
+          "cantidad_pedida": "33",
+          "valor_unitario": "10734291.59",
+          "valor_posicion": "354231622.47",
+          "centro_costo": "CC010",
+          "fecha_entrega_prevista": "2026-06-18"
+        }
+      },
+      {
+        "registro_datos": 269085,
+        "linea_fisica_fin": 269086,
+        "valores": {
+          "id_orden": "OC00105267",
+          "posicion": "20",
+          "cuenta_contable": "510500",
+          "cantidad_pedida": "27",
+          "valor_unitario": "6124020.67",
+          "valor_posicion": "165348558.09",
+          "centro_costo": "CC063",
+          "fecha_entrega_prevista": "2026-05-18"
+        }
+      },
+      {
+        "registro_datos": 269086,
+        "linea_fisica_fin": 269087,
+        "valores": {
+          "id_orden": "OC00105267",
+          "posicion": "30",
+          "cuenta_contable": "510100",
+          "cantidad_pedida": "43",
+          "valor_unitario": "66799100.9",
+          "valor_posicion": "2872361338.7",
+          "centro_costo": "CC007",
+          "fecha_entrega_prevista": "2026-07-02"
+        }
+      },
+      {
+        "registro_datos": 269087,
+        "linea_fisica_fin": 269088,
+        "valores": {
+          "id_orden": "OC00105267",
+          "posicion": "40",
+          "cuenta_contable": "510200",
+          "cantidad_pedida": "49",
+          "valor_unitario": "16107285.89",
+          "valor_posicion": "789257008.61",
+          "centro_costo": "CC021",
+          "fecha_entrega_prevista": "2026-05-22"
+        }
+      },
+      {
+        "registro_datos": 331604,
+        "linea_fisica_fin": 331605,
+        "valores": {
+          "id_orden": "OC00129697",
+          "posicion": "10",
+          "cuenta_contable": "510400",
+          "cantidad_pedida": "48",
+          "valor_unitario": "2371066.27",
+          "valor_posicion": "113811180.96",
+          "centro_costo": "CC072",
+          "fecha_entrega_prevista": "2026-04-29"
+        }
+      },
+      {
+        "registro_datos": 331605,
+        "linea_fisica_fin": 331606,
+        "valores": {
+          "id_orden": "OC00129697",
+          "posicion": "20",
+          "cuenta_contable": "510400",
+          "cantidad_pedida": "10",
+          "valor_unitario": "11872726.98",
+          "valor_posicion": "118727269.8",
+          "centro_costo": "CC005",
+          "fecha_entrega_prevista": "2026-06-12"
+        }
+      },
+      {
+        "registro_datos": 331606,
+        "linea_fisica_fin": 331607,
+        "valores": {
+          "id_orden": "OC00129697",
+          "posicion": "30",
+          "cuenta_contable": "510400",
+          "cantidad_pedida": "46",
+          "valor_unitario": "85344566.99",
+          "valor_posicion": "3925850081.54",
+          "centro_costo": "CC015",
+          "fecha_entrega_prevista": "2026-05-06"
+        }
+      },
+      {
+        "registro_datos": 331607,
+        "linea_fisica_fin": 331608,
+        "valores": {
+          "id_orden": "OC00129697",
+          "posicion": "40",
+          "cuenta_contable": "510400",
+          "cantidad_pedida": "26",
+          "valor_unitario": "3031793.0",
+          "valor_posicion": "78826618.0",
+          "centro_costo": "CC030",
+          "fecha_entrega_prevista": "2026-05-17"
+        }
+      },
+      {
+        "registro_datos": 341049,
+        "linea_fisica_fin": 341050,
+        "valores": {
+          "id_orden": "OC00133388",
+          "posicion": "10",
+          "cuenta_contable": "510100",
+          "cantidad_pedida": "28",
+          "valor_unitario": "225766338.65",
+          "valor_posicion": "6321457482.2",
+          "centro_costo": "CC065",
+          "fecha_entrega_prevista": "2026-04-10"
+        }
+      },
+      {
+        "registro_datos": 341050,
+        "linea_fisica_fin": 341051,
+        "valores": {
+          "id_orden": "OC00133388",
+          "posicion": "20",
+          "cuenta_contable": "510200",
+          "cantidad_pedida": "8",
+          "valor_unitario": "281107.85",
+          "valor_posicion": "2248862.8",
+          "centro_costo": "CC002",
+          "fecha_entrega_prevista": "2026-04-09"
+        }
+      },
+      {
+        "registro_datos": 341051,
+        "linea_fisica_fin": 341052,
+        "valores": {
+          "id_orden": "OC00133388",
+          "posicion": "30",
+          "cuenta_contable": "510200",
+          "cantidad_pedida": "19",
+          "valor_unitario": "7522676.19",
+          "valor_posicion": "142930847.61",
+          "centro_costo": "CC072",
+          "fecha_entrega_prevista": "2026-04-09"
+        }
+      }
+    ],
+    "recepciones.csv": [
+      {
+        "registro_datos": 91,
+        "linea_fisica_fin": 92,
+        "valores": {
+          "id_recepcion": "R000000091",
+          "id_orden": "OC00000036",
+          "posicion": "10",
+          "fecha_recepcion": "2026-04-25",
+          "cantidad_recibida": "-2.0",
+          "usuario_recepcion": "U00178",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 92,
+        "linea_fisica_fin": 93,
+        "valores": {
+          "id_recepcion": "R000000092",
+          "id_orden": "OC00000036",
+          "posicion": "20",
+          "fecha_recepcion": "2026-04-07",
+          "cantidad_recibida": "15.0",
+          "usuario_recepcion": "U00103",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 93,
+        "linea_fisica_fin": 94,
+        "valores": {
+          "id_recepcion": "R000000093",
+          "id_orden": "OC00000036",
+          "posicion": "30",
+          "fecha_recepcion": "2026-05-15",
+          "cantidad_recibida": "7.0",
+          "usuario_recepcion": "U00264",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 838,
+        "linea_fisica_fin": 839,
+        "valores": {
+          "id_recepcion": "R000000838",
+          "id_orden": "OC00000334",
+          "posicion": "10",
+          "fecha_recepcion": "2026-09-07",
+          "cantidad_recibida": "49.0",
+          "usuario_recepcion": "U00405",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 839,
+        "linea_fisica_fin": 840,
+        "valores": {
+          "id_recepcion": "R000000839",
+          "id_orden": "OC00000334",
+          "posicion": "20",
+          "fecha_recepcion": "2026-07-23",
+          "cantidad_recibida": "9.85",
+          "usuario_recepcion": "U00197",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 840,
+        "linea_fisica_fin": 841,
+        "valores": {
+          "id_recepcion": "R000000840",
+          "id_orden": "OC00000334",
+          "posicion": "20",
+          "fecha_recepcion": "2026-07-31",
+          "cantidad_recibida": "24.15",
+          "usuario_recepcion": "U00310",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 841,
+        "linea_fisica_fin": 842,
+        "valores": {
+          "id_recepcion": "R000000841",
+          "id_orden": "OC00000334",
+          "posicion": "30",
+          "fecha_recepcion": "2026-09-04",
+          "cantidad_recibida": "46.0",
+          "usuario_recepcion": "U00273",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 1006,
+        "linea_fisica_fin": 1007,
+        "valores": {
+          "id_recepcion": "R000001006",
+          "id_orden": "OC00000404",
+          "posicion": "10",
+          "fecha_recepcion": "2026-05-20",
+          "cantidad_recibida": "0.59",
+          "usuario_recepcion": "U00283",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 1007,
+        "linea_fisica_fin": 1008,
+        "valores": {
+          "id_recepcion": "R000001007",
+          "id_orden": "OC00000404",
+          "posicion": "10",
+          "fecha_recepcion": "2026-05-15",
+          "cantidad_recibida": "0.41",
+          "usuario_recepcion": "U00316",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 1008,
+        "linea_fisica_fin": 1009,
+        "valores": {
+          "id_recepcion": "R000001008",
+          "id_orden": "OC00000404",
+          "posicion": "20",
+          "fecha_recepcion": "2026-05-30",
+          "cantidad_recibida": "21.47",
+          "usuario_recepcion": "U00487",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 1009,
+        "linea_fisica_fin": 1010,
+        "valores": {
+          "id_recepcion": "R000001009",
+          "id_orden": "OC00000404",
+          "posicion": "20",
+          "fecha_recepcion": "2026-07-04",
+          "cantidad_recibida": "15.53",
+          "usuario_recepcion": "U00228",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 1010,
+        "linea_fisica_fin": 1011,
+        "valores": {
+          "id_recepcion": "R000001010",
+          "id_orden": "OC00000404",
+          "posicion": "30",
+          "fecha_recepcion": "2026-07-13",
+          "cantidad_recibida": "37.0",
+          "usuario_recepcion": "U00159",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 1102,
+        "linea_fisica_fin": 1103,
+        "valores": {
+          "id_recepcion": "R000001102",
+          "id_orden": "OC00000445",
+          "posicion": "10",
+          "fecha_recepcion": "2026-12-18",
+          "cantidad_recibida": "6.0",
+          "usuario_recepcion": "U00472",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 1103,
+        "linea_fisica_fin": 1104,
+        "valores": {
+          "id_recepcion": "R000001103",
+          "id_orden": "OC00000445",
+          "posicion": "30",
+          "fecha_recepcion": "2026-11-07",
+          "cantidad_recibida": "37.0",
+          "usuario_recepcion": "U00085",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 1104,
+        "linea_fisica_fin": 1105,
+        "valores": {
+          "id_recepcion": "R000001104",
+          "id_orden": "OC00000445",
+          "posicion": "40",
+          "fecha_recepcion": "2026-12-15",
+          "cantidad_recibida": "43.0",
+          "usuario_recepcion": "U00289",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 46498,
+        "linea_fisica_fin": 46499,
+        "valores": {
+          "id_recepcion": "R000046498",
+          "id_orden": "OC00019144",
+          "posicion": "10",
+          "fecha_recepcion": "2026-09-16",
+          "cantidad_recibida": "10.75",
+          "usuario_recepcion": "U00479",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 46499,
+        "linea_fisica_fin": 46500,
+        "valores": {
+          "id_recepcion": "R000046499",
+          "id_orden": "OC00019144",
+          "posicion": "10",
+          "fecha_recepcion": "2026-09-12",
+          "cantidad_recibida": "30.25",
+          "usuario_recepcion": "U00034",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 46500,
+        "linea_fisica_fin": 46501,
+        "valores": {
+          "id_recepcion": "R000046500",
+          "id_orden": "OC00019144",
+          "posicion": "20",
+          "fecha_recepcion": "2026-08-13",
+          "cantidad_recibida": "41.0",
+          "usuario_recepcion": "U00292",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 74863,
+        "linea_fisica_fin": 74864,
+        "valores": {
+          "id_recepcion": "R000074863",
+          "id_orden": "OC00030758",
+          "posicion": "10",
+          "fecha_recepcion": "2026-05-23",
+          "cantidad_recibida": "5.0",
+          "usuario_recepcion": "U00152",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 106594,
+        "linea_fisica_fin": 106595,
+        "valores": {
+          "id_recepcion": "R000106594",
+          "id_orden": "OC00043791",
+          "posicion": "10",
+          "fecha_recepcion": "2026-02-26",
+          "cantidad_recibida": "6.0",
+          "usuario_recepcion": "U00012",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 106595,
+        "linea_fisica_fin": 106596,
+        "valores": {
+          "id_recepcion": "R000106595",
+          "id_orden": "OC00043791",
+          "posicion": "20",
+          "fecha_recepcion": "2026-05-22",
+          "cantidad_recibida": "39.0",
+          "usuario_recepcion": "U00252",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 106596,
+        "linea_fisica_fin": 106597,
+        "valores": {
+          "id_recepcion": "R000106596",
+          "id_orden": "OC00043791",
+          "posicion": "30",
+          "fecha_recepcion": "2026-04-09",
+          "cantidad_recibida": "10.2",
+          "usuario_recepcion": "U00464",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 106597,
+        "linea_fisica_fin": 106598,
+        "valores": {
+          "id_recepcion": "R000106597",
+          "id_orden": "OC00043791",
+          "posicion": "30",
+          "fecha_recepcion": "2026-04-04",
+          "cantidad_recibida": "4.8",
+          "usuario_recepcion": "U00488",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 155482,
+        "linea_fisica_fin": 155483,
+        "valores": {
+          "id_recepcion": "R000155482",
+          "id_orden": "OC00063888",
+          "posicion": "20",
+          "fecha_recepcion": "2026-09-18",
+          "cantidad_recibida": "25.0",
+          "usuario_recepcion": "U00182",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 155483,
+        "linea_fisica_fin": 155484,
+        "valores": {
+          "id_recepcion": "R000155483",
+          "id_orden": "OC00063888",
+          "posicion": "30",
+          "fecha_recepcion": "2026-09-17",
+          "cantidad_recibida": "8.23",
+          "usuario_recepcion": "U00092",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 155484,
+        "linea_fisica_fin": 155485,
+        "valores": {
+          "id_recepcion": "R000155484",
+          "id_orden": "OC00063888",
+          "posicion": "30",
+          "fecha_recepcion": "2026-07-29",
+          "cantidad_recibida": "6.77",
+          "usuario_recepcion": "U00247",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 167408,
+        "linea_fisica_fin": 167409,
+        "valores": {
+          "id_recepcion": "R000167408",
+          "id_orden": "OC00068841",
+          "posicion": "10",
+          "fecha_recepcion": "2026-03-13",
+          "cantidad_recibida": "50.0",
+          "usuario_recepcion": "U00047",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 167409,
+        "linea_fisica_fin": 167410,
+        "valores": {
+          "id_recepcion": "R000167409",
+          "id_orden": "OC00068841",
+          "posicion": "20",
+          "fecha_recepcion": "2026-02-13",
+          "cantidad_recibida": "3.0",
+          "usuario_recepcion": "U00138",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 239599,
+        "linea_fisica_fin": 239600,
+        "valores": {
+          "id_recepcion": "R000239599",
+          "id_orden": "OC00098382",
+          "posicion": "10",
+          "fecha_recepcion": "2026-04-17",
+          "cantidad_recibida": "36.0",
+          "usuario_recepcion": "U00370",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 239600,
+        "linea_fisica_fin": 239601,
+        "valores": {
+          "id_recepcion": "R000239600",
+          "id_orden": "OC00098382",
+          "posicion": "30",
+          "fecha_recepcion": "2026-03-31",
+          "cantidad_recibida": "14.27",
+          "usuario_recepcion": "U00047",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 239601,
+        "linea_fisica_fin": 239602,
+        "valores": {
+          "id_recepcion": "R000239601",
+          "id_orden": "OC00098382",
+          "posicion": "30",
+          "fecha_recepcion": "2026-02-23",
+          "cantidad_recibida": "31.73",
+          "usuario_recepcion": "U00132",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 239602,
+        "linea_fisica_fin": 239603,
+        "valores": {
+          "id_recepcion": "R000239602",
+          "id_orden": "OC00098382",
+          "posicion": "40",
+          "fecha_recepcion": "2026-04-09",
+          "cantidad_recibida": "50.0",
+          "usuario_recepcion": "U00080",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 256417,
+        "linea_fisica_fin": 256418,
+        "valores": {
+          "id_recepcion": "R000256417",
+          "id_orden": "OC00105267",
+          "posicion": "20",
+          "fecha_recepcion": "2026-07-30",
+          "cantidad_recibida": "27.0",
+          "usuario_recepcion": "U00401",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 256418,
+        "linea_fisica_fin": 256419,
+        "valores": {
+          "id_recepcion": "R000256418",
+          "id_orden": "OC00105267",
+          "posicion": "30",
+          "fecha_recepcion": "2026-05-23",
+          "cantidad_recibida": "43.0",
+          "usuario_recepcion": "U00171",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 256419,
+        "linea_fisica_fin": 256420,
+        "valores": {
+          "id_recepcion": "R000256419",
+          "id_orden": "OC00105267",
+          "posicion": "40",
+          "fecha_recepcion": "2026-05-17",
+          "cantidad_recibida": "49.0",
+          "usuario_recepcion": "U00175",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 315843,
+        "linea_fisica_fin": 315844,
+        "valores": {
+          "id_recepcion": "R000315843",
+          "id_orden": "OC00129697",
+          "posicion": "20",
+          "fecha_recepcion": "2026-05-23",
+          "cantidad_recibida": "10.0",
+          "usuario_recepcion": "U00434",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 315844,
+        "linea_fisica_fin": 315845,
+        "valores": {
+          "id_recepcion": "R000315844",
+          "id_orden": "OC00129697",
+          "posicion": "30",
+          "fecha_recepcion": "2026-07-05",
+          "cantidad_recibida": "26.41",
+          "usuario_recepcion": "U00252",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 315845,
+        "linea_fisica_fin": 315846,
+        "valores": {
+          "id_recepcion": "R000315845",
+          "id_orden": "OC00129697",
+          "posicion": "30",
+          "fecha_recepcion": "2026-05-05",
+          "cantidad_recibida": "19.59",
+          "usuario_recepcion": "U00457",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 315846,
+        "linea_fisica_fin": 315847,
+        "valores": {
+          "id_recepcion": "R000315846",
+          "id_orden": "OC00129697",
+          "posicion": "40",
+          "fecha_recepcion": "2026-06-19",
+          "cantidad_recibida": "11.93",
+          "usuario_recepcion": "U00117",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 315847,
+        "linea_fisica_fin": 315848,
+        "valores": {
+          "id_recepcion": "R000315847",
+          "id_orden": "OC00129697",
+          "posicion": "40",
+          "fecha_recepcion": "2026-04-26",
+          "cantidad_recibida": "14.07",
+          "usuario_recepcion": "U00069",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 324816,
+        "linea_fisica_fin": 324817,
+        "valores": {
+          "id_recepcion": "R000324816",
+          "id_orden": "OC00133388",
+          "posicion": "10",
+          "fecha_recepcion": "2026-03-26",
+          "cantidad_recibida": "28.0",
+          "usuario_recepcion": "U00192",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 324817,
+        "linea_fisica_fin": 324818,
+        "valores": {
+          "id_recepcion": "R000324817",
+          "id_orden": "OC00133388",
+          "posicion": "20",
+          "fecha_recepcion": "2026-05-08",
+          "cantidad_recibida": "5.34",
+          "usuario_recepcion": "U00012",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 324818,
+        "linea_fisica_fin": 324819,
+        "valores": {
+          "id_recepcion": "R000324818",
+          "id_orden": "OC00133388",
+          "posicion": "20",
+          "fecha_recepcion": "2026-05-09",
+          "cantidad_recibida": "2.66",
+          "usuario_recepcion": "U00345",
+          "estado_recepcion": "REGISTRADA"
+        }
+      },
+      {
+        "registro_datos": 324819,
+        "linea_fisica_fin": 324820,
+        "valores": {
+          "id_recepcion": "R000324819",
+          "id_orden": "OC00133388",
+          "posicion": "30",
+          "fecha_recepcion": "2026-04-21",
+          "cantidad_recibida": "19.0",
+          "usuario_recepcion": "U00408",
+          "estado_recepcion": "REGISTRADA"
+        }
+      }
+    ],
+    "detalle_facturas.csv": [
+      {
+        "registro_datos": 940,
+        "linea_fisica_fin": 941,
+        "valores": {
+          "id_factura": "F000000547",
+          "id_orden": "OC00129697",
+          "posicion": "10.0",
+          "valor_linea": "125192299.06",
+          "cantidad_facturada": "52.8"
+        }
+      },
+      {
+        "registro_datos": 1590,
+        "linea_fisica_fin": 1591,
+        "valores": {
+          "id_factura": "F000000930",
+          "id_orden": "OC00019144",
+          "posicion": "30.0",
+          "valor_linea": "54971531.25",
+          "cantidad_facturada": "25.0"
+        }
+      },
+      {
+        "registro_datos": 1591,
+        "linea_fisica_fin": 1592,
+        "valores": {
+          "id_factura": "F000000930",
+          "id_orden": "OC00019144",
+          "posicion": "20.0",
+          "valor_linea": "171892498.56",
+          "cantidad_facturada": "20.5"
+        }
+      },
+      {
+        "registro_datos": 11930,
+        "linea_fisica_fin": 11931,
+        "valores": {
+          "id_factura": "F000006951",
+          "id_orden": "OC00068841",
+          "posicion": "10.0",
+          "valor_linea": "1200967235.17",
+          "cantidad_facturada": "16.67"
+        }
+      },
+      {
+        "registro_datos": 11931,
+        "linea_fisica_fin": 11932,
+        "valores": {
+          "id_factura": "F000006951",
+          "id_orden": "OC00068841",
+          "posicion": "30.0",
+          "valor_linea": "47157296.7",
+          "cantidad_facturada": "15.0"
+        }
+      },
+      {
+        "registro_datos": 11932,
+        "linea_fisica_fin": 11933,
+        "valores": {
+          "id_factura": "F000006951",
+          "id_orden": "OC00068841",
+          "posicion": "30.0",
+          "valor_linea": "47157296.7",
+          "cantidad_facturada": "15.0"
+        }
+      },
+      {
+        "registro_datos": 17868,
+        "linea_fisica_fin": 17869,
+        "valores": {
+          "id_factura": "F000010322",
+          "id_orden": "OC00000445",
+          "posicion": "30.0",
+          "valor_linea": "260828.17",
+          "cantidad_facturada": "37.0"
+        }
+      },
+      {
+        "registro_datos": 21115,
+        "linea_fisica_fin": 21116,
+        "valores": {
+          "id_factura": "F000012198",
+          "id_orden": "OC00105267",
+          "posicion": "20.0",
+          "valor_linea": "165348558.09",
+          "cantidad_facturada": "27.0"
+        }
+      },
+      {
+        "registro_datos": 24004,
+        "linea_fisica_fin": 24005,
+        "valores": {
+          "id_factura": "F000013855",
+          "id_orden": "OC00043791",
+          "posicion": "30.0",
+          "valor_linea": "13254863.55",
+          "cantidad_facturada": "7.5"
+        }
+      },
+      {
+        "registro_datos": 24005,
+        "linea_fisica_fin": 24006,
+        "valores": {
+          "id_factura": "F000013855",
+          "id_orden": "OC00043791",
+          "posicion": "30.0",
+          "valor_linea": "6627431.78",
+          "cantidad_facturada": "3.75"
+        }
+      },
+      {
+        "registro_datos": 26900,
+        "linea_fisica_fin": 26901,
+        "valores": {
+          "id_factura": "F000015523",
+          "id_orden": "OC00000445",
+          "posicion": "40.0",
+          "valor_linea": "8666.54",
+          "cantidad_facturada": "10.75"
+        }
+      },
+      {
+        "registro_datos": 26901,
+        "linea_fisica_fin": 26902,
+        "valores": {
+          "id_factura": "F000015523",
+          "id_orden": "OC00000445",
+          "posicion": "40.0",
+          "valor_linea": "17333.08",
+          "cantidad_facturada": "21.5"
+        }
+      },
+      {
+        "registro_datos": 38483,
+        "linea_fisica_fin": 38484,
+        "valores": {
+          "id_factura": "F000022179",
+          "id_orden": "OC00063888",
+          "posicion": "20.0",
+          "valor_linea": "42738416.12",
+          "cantidad_facturada": "12.5"
+        }
+      },
+      {
+        "registro_datos": 38484,
+        "linea_fisica_fin": 38485,
+        "valores": {
+          "id_factura": "F000022179",
+          "id_orden": "OC00063888",
+          "posicion": "30.0",
+          "valor_linea": "134016063.38",
+          "cantidad_facturada": "7.5"
+        }
+      },
+      {
+        "registro_datos": 49516,
+        "linea_fisica_fin": 49517,
+        "valores": {
+          "id_factura": "F000028552",
+          "id_orden": "OC00043791",
+          "posicion": "10.0",
+          "valor_linea": "20105159.22",
+          "cantidad_facturada": "3.0"
+        }
+      },
+      {
+        "registro_datos": 49517,
+        "linea_fisica_fin": 49518,
+        "valores": {
+          "id_factura": "F000028552",
+          "id_orden": "OC00043791",
+          "posicion": "30.0",
+          "valor_linea": "13254863.55",
+          "cantidad_facturada": "7.5"
+        }
+      },
+      {
+        "registro_datos": 66013,
+        "linea_fisica_fin": 66014,
+        "valores": {
+          "id_factura": "F000037970",
+          "id_orden": "OC00063888",
+          "posicion": "20.0",
+          "valor_linea": "21369208.06",
+          "cantidad_facturada": "6.25"
+        }
+      },
+      {
+        "registro_datos": 66014,
+        "linea_fisica_fin": 66015,
+        "valores": {
+          "id_factura": "F000037970",
+          "id_orden": "OC00063888",
+          "posicion": "20.0",
+          "valor_linea": "28492277.42",
+          "cantidad_facturada": "8.33"
+        }
+      },
+      {
+        "registro_datos": 66015,
+        "linea_fisica_fin": 66016,
+        "valores": {
+          "id_factura": "F000037970",
+          "id_orden": "OC00063888",
+          "posicion": "20.0",
+          "valor_linea": "28492277.42",
+          "cantidad_facturada": "8.33"
+        }
+      },
+      {
+        "registro_datos": 70209,
+        "linea_fisica_fin": 70210,
+        "valores": {
+          "id_factura": "F000040381",
+          "id_orden": "OC00068841",
+          "posicion": "10.0",
+          "valor_linea": "3602901705.5",
+          "cantidad_facturada": "50.0"
+        }
+      },
+      {
+        "registro_datos": 70343,
+        "linea_fisica_fin": 70344,
+        "valores": {
+          "id_factura": "F000040456",
+          "id_orden": "OC00133388",
+          "posicion": "10.0",
+          "valor_linea": "1580364370.55",
+          "cantidad_facturada": "7.0"
+        }
+      },
+      {
+        "registro_datos": 70344,
+        "linea_fisica_fin": 70345,
+        "valores": {
+          "id_factura": "F000040456",
+          "id_orden": "OC00133388",
+          "posicion": "10.0",
+          "valor_linea": "2107152494.07",
+          "cantidad_facturada": "9.33"
+        }
+      },
+      {
+        "registro_datos": 70345,
+        "linea_fisica_fin": 70346,
+        "valores": {
+          "id_factura": "F000040456",
+          "id_orden": "OC00133388",
+          "posicion": "30.0",
+          "valor_linea": "35732711.9",
+          "cantidad_facturada": "4.75"
+        }
+      },
+      {
+        "registro_datos": 88243,
+        "linea_fisica_fin": 88244,
+        "valores": {
+          "id_factura": "F000050744",
+          "id_orden": "OC00030758",
+          "posicion": "20.0",
+          "valor_linea": "2182612.59",
+          "cantidad_facturada": "53.9"
+        }
+      },
+      {
+        "registro_datos": 98718,
+        "linea_fisica_fin": 98719,
+        "valores": {
+          "id_factura": "F000056711",
+          "id_orden": "OC00098382",
+          "posicion": "30.0",
+          "valor_linea": "1141797272.41",
+          "cantidad_facturada": "11.5"
+        }
+      },
+      {
+        "registro_datos": 98719,
+        "linea_fisica_fin": 98720,
+        "valores": {
+          "id_factura": "F000056711",
+          "id_orden": "OC00098382",
+          "posicion": "20.0",
+          "valor_linea": "185871157.28",
+          "cantidad_facturada": "16.0"
+        }
+      },
+      {
+        "registro_datos": 98720,
+        "linea_fisica_fin": 98721,
+        "valores": {
+          "id_factura": "F000056711",
+          "id_orden": "OC00098382",
+          "posicion": "40.0",
+          "valor_linea": "15682369.67",
+          "cantidad_facturada": "16.67"
+        }
+      },
+      {
+        "registro_datos": 104151,
+        "linea_fisica_fin": 104152,
+        "valores": {
+          "id_factura": "F000059824",
+          "id_orden": "OC00019144",
+          "posicion": "20.0",
+          "valor_linea": "257838747.85",
+          "cantidad_facturada": "30.75"
+        }
+      },
+      {
+        "registro_datos": 105290,
+        "linea_fisica_fin": 105291,
+        "valores": {
+          "id_factura": "F000060496",
+          "id_orden": "OC00133388",
+          "posicion": "30.0",
+          "valor_linea": "142930847.61",
+          "cantidad_facturada": "19.0"
+        }
+      },
+      {
+        "registro_datos": 106643,
+        "linea_fisica_fin": 106644,
+        "valores": {
+          "id_factura": "F000061266",
+          "id_orden": "OC00000404",
+          "posicion": "40.0",
+          "valor_linea": "2851409326.05",
+          "cantidad_facturada": "22.5"
+        }
+      },
+      {
+        "registro_datos": 106644,
+        "linea_fisica_fin": 106645,
+        "valores": {
+          "id_factura": "F000061266",
+          "id_orden": "OC00000404",
+          "posicion": "30.0",
+          "valor_linea": "34550044.08",
+          "cantidad_facturada": "18.5"
+        }
+      },
+      {
+        "registro_datos": 111812,
+        "linea_fisica_fin": 111813,
+        "valores": {
+          "id_factura": "F000064232",
+          "id_orden": "OC00098382",
+          "posicion": "30.0",
+          "valor_linea": "2283594544.82",
+          "cantidad_facturada": "23.0"
+        }
+      },
+      {
+        "registro_datos": 111813,
+        "linea_fisica_fin": 111814,
+        "valores": {
+          "id_factura": "F000064232",
+          "id_orden": "OC00098382",
+          "posicion": "30.0",
+          "valor_linea": "2511953999.3",
+          "cantidad_facturada": "25.3"
+        }
+      },
+      {
+        "registro_datos": 114142,
+        "linea_fisica_fin": 114143,
+        "valores": {
+          "id_factura": "F000065561",
+          "id_orden": "OC00000404",
+          "posicion": "30.0",
+          "valor_linea": "69100088.15",
+          "cantidad_facturada": "37.0"
+        }
+      },
+      {
+        "registro_datos": 116191,
+        "linea_fisica_fin": 116192,
+        "valores": {
+          "id_factura": "F000066733",
+          "id_orden": "OC00098382",
+          "posicion": "30.0",
+          "valor_linea": "3425391817.23",
+          "cantidad_facturada": "34.5"
+        }
+      },
+      {
+        "registro_datos": 127528,
+        "linea_fisica_fin": 127529,
+        "valores": {
+          "id_factura": "F000073296",
+          "id_orden": "OC00000404",
+          "posicion": "30.0",
+          "valor_linea": "11516681.36",
+          "cantidad_facturada": "6.17"
+        }
+      },
+      {
+        "registro_datos": 127529,
+        "linea_fisica_fin": 127530,
+        "valores": {
+          "id_factura": "F000073296",
+          "id_orden": "OC00000404",
+          "posicion": "20.0",
+          "valor_linea": "15033610.14",
+          "cantidad_facturada": "9.25"
+        }
+      },
+      {
+        "registro_datos": 127530,
+        "linea_fisica_fin": 127531,
+        "valores": {
+          "id_factura": "F000073296",
+          "id_orden": "OC00000404",
+          "posicion": "20.0",
+          "valor_linea": "20044813.52",
+          "cantidad_facturada": "12.33"
+        }
+      },
+      {
+        "registro_datos": 130496,
+        "linea_fisica_fin": 130497,
+        "valores": {
+          "id_factura": "F000012198",
+          "id_orden": "OC00105267",
+          "posicion": "20.0",
+          "valor_linea": "165348558.09",
+          "cantidad_facturada": "27.0"
+        }
+      },
+      {
+        "registro_datos": 130599,
+        "linea_fisica_fin": 130600,
+        "valores": {
+          "id_factura": "F000056711",
+          "id_orden": "OC00098382",
+          "posicion": "30.0",
+          "valor_linea": "1141797272.41",
+          "cantidad_facturada": "11.5"
+        }
+      },
+      {
+        "registro_datos": 130855,
+        "linea_fisica_fin": 130856,
+        "valores": {
+          "id_factura": "F000073296",
+          "id_orden": "OC00000404",
+          "posicion": "20.0",
+          "valor_linea": "15033610.14",
+          "cantidad_facturada": "9.25"
+        }
+      }
+    ],
+    "facturas.csv": [
+      {
+        "registro_datos": 547,
+        "linea_fisica_fin": 548,
+        "valores": {
+          "id_factura": "F000000547",
+          "id_proveedor": "P0007297",
+          "fecha_documento": "2026-05-19",
+          "fecha_registro": "2026-05-21",
+          "moneda": "COP",
+          "valor_factura": "125192299.06",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-05-22"
+        }
+      },
+      {
+        "registro_datos": 930,
+        "linea_fisica_fin": 931,
+        "valores": {
+          "id_factura": "F000000930",
+          "id_proveedor": "P0005275",
+          "fecha_documento": "2026-09-07",
+          "fecha_registro": "2026-09-16",
+          "moneda": "COP",
+          "valor_factura": "226864029.81",
+          "estado_factura": "REGISTRADA",
+          "fecha_carga_sistema": "2026-09-24"
+        }
+      },
+      {
+        "registro_datos": 6951,
+        "linea_fisica_fin": 6952,
+        "valores": {
+          "id_factura": "F000006951",
+          "id_proveedor": "P0000617",
+          "fecha_documento": "2026-04-14",
+          "fecha_registro": "2026-04-18",
+          "moneda": "COP",
+          "valor_factura": "1295281828.57",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-04-22"
+        }
+      },
+      {
+        "registro_datos": 10322,
+        "linea_fisica_fin": 10323,
+        "valores": {
+          "id_factura": "F000010322",
+          "id_proveedor": "P0001073",
+          "fecha_documento": "2026-12-04",
+          "fecha_registro": "2026-12-23",
+          "moneda": "USD",
+          "valor_factura": "260828.17",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-12-09"
+        }
+      },
+      {
+        "registro_datos": 12198,
+        "linea_fisica_fin": 12199,
+        "valores": {
+          "id_factura": "F000012198",
+          "id_proveedor": "P0006120",
+          "fecha_documento": "2026-08-14",
+          "fecha_registro": "2026-08-28",
+          "moneda": "COP",
+          "valor_factura": "330697116.18",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-08-20"
+        }
+      },
+      {
+        "registro_datos": 13855,
+        "linea_fisica_fin": 13856,
+        "valores": {
+          "id_factura": "F000013855",
+          "id_proveedor": "P0007579",
+          "fecha_documento": "2026-05-16",
+          "fecha_registro": "2026-05-27",
+          "moneda": "COP",
+          "valor_factura": "19882295.33",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-05-20"
+        }
+      },
+      {
+        "registro_datos": 15523,
+        "linea_fisica_fin": 15524,
+        "valores": {
+          "id_factura": "F000015523",
+          "id_proveedor": "P0001073",
+          "fecha_documento": "2027-01-01",
+          "fecha_registro": "2027-01-03",
+          "moneda": "USD",
+          "valor_factura": "25999.62",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2027-01-13"
+        }
+      },
+      {
+        "registro_datos": 22179,
+        "linea_fisica_fin": 22180,
+        "valores": {
+          "id_factura": "F000022179",
+          "id_proveedor": "P0005245",
+          "fecha_documento": "2026-08-09",
+          "fecha_registro": "2026-08-12",
+          "moneda": "COP",
+          "valor_factura": "176754479.5",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-08-22"
+        }
+      },
+      {
+        "registro_datos": 28552,
+        "linea_fisica_fin": 28553,
+        "valores": {
+          "id_factura": "F000028552",
+          "id_proveedor": "P0007579",
+          "fecha_documento": "2026-05-03",
+          "fecha_registro": "2026-05-12",
+          "moneda": "COP",
+          "valor_factura": "33360022.77",
+          "estado_factura": "REGISTRADA",
+          "fecha_carga_sistema": "2026-05-07"
+        }
+      },
+      {
+        "registro_datos": 37970,
+        "linea_fisica_fin": 37971,
+        "valores": {
+          "id_factura": "F000037970",
+          "id_proveedor": "P0005245",
+          "fecha_documento": "2026-09-21",
+          "fecha_registro": "2026-10-03",
+          "moneda": "COP",
+          "valor_factura": "78353762.9",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-09-28"
+        }
+      },
+      {
+        "registro_datos": 40381,
+        "linea_fisica_fin": 40382,
+        "valores": {
+          "id_factura": "F000040381",
+          "id_proveedor": "P0000617",
+          "fecha_documento": "2026-03-16",
+          "fecha_registro": "2026-03-31",
+          "moneda": "COP",
+          "valor_factura": "3602901705.5",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-03-26"
+        }
+      },
+      {
+        "registro_datos": 40456,
+        "linea_fisica_fin": 40457,
+        "valores": {
+          "id_factura": "F000040456",
+          "id_proveedor": "P0005214",
+          "fecha_documento": "2026-06-15",
+          "fecha_registro": "2026-07-03",
+          "moneda": "COP",
+          "valor_factura": "3723249576.52",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-06-24"
+        }
+      },
+      {
+        "registro_datos": 50744,
+        "linea_fisica_fin": 50745,
+        "valores": {
+          "id_factura": "F000050744",
+          "id_proveedor": "P0001186",
+          "fecha_documento": "2026-07-19",
+          "fecha_registro": "2026-07-31",
+          "moneda": "USD",
+          "valor_factura": "2182612.59",
+          "estado_factura": "REGISTRADA",
+          "fecha_carga_sistema": "2026-08-02"
+        }
+      },
+      {
+        "registro_datos": 56711,
+        "linea_fisica_fin": 56712,
+        "valores": {
+          "id_factura": "F000056711",
+          "id_proveedor": "P0007037",
+          "fecha_documento": "2026-04-20",
+          "fecha_registro": "2026-04-29",
+          "moneda": "COP",
+          "valor_factura": "2485148071.77",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-05-10"
+        }
+      },
+      {
+        "registro_datos": 59824,
+        "linea_fisica_fin": 59825,
+        "valores": {
+          "id_factura": "F000059824",
+          "id_proveedor": "P0005275",
+          "fecha_documento": "2026-10-03",
+          "fecha_registro": "2026-10-14",
+          "moneda": "COP",
+          "valor_factura": "257838747.85",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-10-11"
+        }
+      },
+      {
+        "registro_datos": 60496,
+        "linea_fisica_fin": 60497,
+        "valores": {
+          "id_factura": "F000060496",
+          "id_proveedor": "P0005214",
+          "fecha_documento": "2026-06-19",
+          "fecha_registro": "2026-07-04",
+          "moneda": "COP",
+          "valor_factura": "142930847.61",
+          "estado_factura": "REGISTRADA",
+          "fecha_carga_sistema": "2026-07-03"
+        }
+      },
+      {
+        "registro_datos": 61266,
+        "linea_fisica_fin": 61267,
+        "valores": {
+          "id_factura": "F000061266",
+          "id_proveedor": "P0005330",
+          "fecha_documento": "2026-05-07",
+          "fecha_registro": "2026-05-21",
+          "moneda": "COP",
+          "valor_factura": "2885959370.13",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-05-19"
+        }
+      },
+      {
+        "registro_datos": 64232,
+        "linea_fisica_fin": 64233,
+        "valores": {
+          "id_factura": "F000064232",
+          "id_proveedor": "P0007037",
+          "fecha_documento": "2026-05-03",
+          "fecha_registro": "2026-05-22",
+          "moneda": "COP",
+          "valor_factura": "4795548544.12",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-05-06"
+        }
+      },
+      {
+        "registro_datos": 65561,
+        "linea_fisica_fin": 65562,
+        "valores": {
+          "id_factura": "F000065561",
+          "id_proveedor": "P0005330",
+          "fecha_documento": "2026-06-11",
+          "fecha_registro": "2026-06-21",
+          "moneda": "COP",
+          "valor_factura": "69100088.15",
+          "estado_factura": "REGISTRADA",
+          "fecha_carga_sistema": "2026-06-19"
+        }
+      },
+      {
+        "registro_datos": 66733,
+        "linea_fisica_fin": 66734,
+        "valores": {
+          "id_factura": "F000066733",
+          "id_proveedor": "P0007037",
+          "fecha_documento": "2026-04-13",
+          "fecha_registro": "2026-04-16",
+          "moneda": "COP",
+          "valor_factura": "3425391817.23",
+          "estado_factura": "ANULADA",
+          "fecha_carga_sistema": "2026-04-16"
+        }
+      },
+      {
+        "registro_datos": 73296,
+        "linea_fisica_fin": 73297,
+        "valores": {
+          "id_factura": "F000073296",
+          "id_proveedor": "P0005330",
+          "fecha_documento": "2026-06-26",
+          "fecha_registro": "2026-07-09",
+          "moneda": "COP",
+          "valor_factura": "61628715.16",
+          "estado_factura": "PAGADA",
+          "fecha_carga_sistema": "2026-07-05"
+        }
+      }
+    ],
+    "movimientos_contables.csv": [
+      {
+        "registro_datos": 616,
+        "linea_fisica_fin": 617,
+        "valores": {
+          "id_movimiento": "M0000000616",
+          "documento_contable": "DOC0000000616",
+          "id_factura": "F000000547",
+          "fecha_contabilizacion": "2026-05-21",
+          "cuenta_contable": "240800",
+          "importe": "125192299.06",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-06-20"
+        }
+      },
+      {
+        "registro_datos": 1042,
+        "linea_fisica_fin": 1043,
+        "valores": {
+          "id_movimiento": "M0000001042",
+          "documento_contable": "DOC0000001042",
+          "id_factura": "F000000930",
+          "fecha_contabilizacion": "2026-09-16",
+          "cuenta_contable": "240800",
+          "importe": "226864029.81",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-10-16"
+        }
+      },
+      {
+        "registro_datos": 7776,
+        "linea_fisica_fin": 7777,
+        "valores": {
+          "id_movimiento": "M0000007776",
+          "documento_contable": "DOC0000007776",
+          "id_factura": "F000006951",
+          "fecha_contabilizacion": "2026-04-18",
+          "cuenta_contable": "240800",
+          "importe": "1295281828.57",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-05-18"
+        }
+      },
+      {
+        "registro_datos": 11544,
+        "linea_fisica_fin": 11545,
+        "valores": {
+          "id_movimiento": "M0000011544",
+          "documento_contable": "DOC0000011544",
+          "id_factura": "F000010322",
+          "fecha_contabilizacion": "2026-12-23",
+          "cuenta_contable": "240800",
+          "importe": "260828.17",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2027-01-22"
+        }
+      },
+      {
+        "registro_datos": 13608,
+        "linea_fisica_fin": 13609,
+        "valores": {
+          "id_movimiento": "M0000013608",
+          "documento_contable": "DOC0000013608",
+          "id_factura": "F000012198",
+          "fecha_contabilizacion": "2026-08-28",
+          "cuenta_contable": "240800",
+          "importe": "330697116.18",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-09-27"
+        }
+      },
+      {
+        "registro_datos": 15472,
+        "linea_fisica_fin": 15473,
+        "valores": {
+          "id_movimiento": "M0000015472",
+          "documento_contable": "DOC0000015472",
+          "id_factura": "F000013855",
+          "fecha_contabilizacion": "2026-05-27",
+          "cuenta_contable": "240800",
+          "importe": "19882295.33",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-06-26"
+        }
+      },
+      {
+        "registro_datos": 17356,
+        "linea_fisica_fin": 17357,
+        "valores": {
+          "id_movimiento": "M0000017356",
+          "documento_contable": "DOC0000017356",
+          "id_factura": "F000015523",
+          "fecha_contabilizacion": "2027-01-03",
+          "cuenta_contable": "240800",
+          "importe": "25999.62",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2027-02-02"
+        }
+      },
+      {
+        "registro_datos": 24781,
+        "linea_fisica_fin": 24782,
+        "valores": {
+          "id_movimiento": "M0000024781",
+          "documento_contable": "DOC0000024781",
+          "id_factura": "F000022179",
+          "fecha_contabilizacion": "2026-08-12",
+          "cuenta_contable": "240800",
+          "importe": "176754479.5",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-09-11"
+        }
+      },
+      {
+        "registro_datos": 31943,
+        "linea_fisica_fin": 31944,
+        "valores": {
+          "id_movimiento": "M0000031943",
+          "documento_contable": "DOC0000031943",
+          "id_factura": "F000028552",
+          "fecha_contabilizacion": "2026-05-12",
+          "cuenta_contable": "240800",
+          "importe": "33360022.77",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-06-11"
+        }
+      },
+      {
+        "registro_datos": 42546,
+        "linea_fisica_fin": 42547,
+        "valores": {
+          "id_movimiento": "M0000042546",
+          "documento_contable": "DOC0000042546",
+          "id_factura": "F000037970",
+          "fecha_contabilizacion": "2026-10-03",
+          "cuenta_contable": "240800",
+          "importe": "78353762.9",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-11-02"
+        }
+      },
+      {
+        "registro_datos": 45238,
+        "linea_fisica_fin": 45239,
+        "valores": {
+          "id_movimiento": "M0000045238",
+          "documento_contable": "DOC0000045238",
+          "id_factura": "F000040381",
+          "fecha_contabilizacion": "2026-03-31",
+          "cuenta_contable": "240800",
+          "importe": "3602901705.5",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-04-30"
+        }
+      },
+      {
+        "registro_datos": 45322,
+        "linea_fisica_fin": 45323,
+        "valores": {
+          "id_movimiento": "M0000045322",
+          "documento_contable": "DOC0000045322",
+          "id_factura": "F000040456",
+          "fecha_contabilizacion": "2026-07-03",
+          "cuenta_contable": "240800",
+          "importe": "3723249576.52",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-08-02"
+        }
+      },
+      {
+        "registro_datos": 56755,
+        "linea_fisica_fin": 56756,
+        "valores": {
+          "id_movimiento": "M0000056755",
+          "documento_contable": "DOC0000056755",
+          "id_factura": "F000050744",
+          "fecha_contabilizacion": "2026-07-31",
+          "cuenta_contable": "240800",
+          "importe": "2182612.59",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-08-30"
+        }
+      },
+      {
+        "registro_datos": 63386,
+        "linea_fisica_fin": 63387,
+        "valores": {
+          "id_movimiento": "M0000063386",
+          "documento_contable": "DOC0000063386",
+          "id_factura": "F000056711",
+          "fecha_contabilizacion": "2026-04-29",
+          "cuenta_contable": "240800",
+          "importe": "2485148071.77",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-05-29"
+        }
+      },
+      {
+        "registro_datos": 66869,
+        "linea_fisica_fin": 66870,
+        "valores": {
+          "id_movimiento": "M0000066869",
+          "documento_contable": "DOC0000066869",
+          "id_factura": "F000059824",
+          "fecha_contabilizacion": "2026-10-14",
+          "cuenta_contable": "240800",
+          "importe": "257838747.85",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-11-13"
+        }
+      },
+      {
+        "registro_datos": 67614,
+        "linea_fisica_fin": 67615,
+        "valores": {
+          "id_movimiento": "M0000067614",
+          "documento_contable": "DOC0000067614",
+          "id_factura": "F000060496",
+          "fecha_contabilizacion": "2026-07-04",
+          "cuenta_contable": "240800",
+          "importe": "142930847.61",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-08-03"
+        }
+      },
+      {
+        "registro_datos": 68474,
+        "linea_fisica_fin": 68475,
+        "valores": {
+          "id_movimiento": "M0000068474",
+          "documento_contable": "DOC0000068474",
+          "id_factura": "F000061266",
+          "fecha_contabilizacion": "2026-05-21",
+          "cuenta_contable": "240800",
+          "importe": "2885959370.13",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-06-20"
+        }
+      },
+      {
+        "registro_datos": 71778,
+        "linea_fisica_fin": 71779,
+        "valores": {
+          "id_movimiento": "M0000071778",
+          "documento_contable": "DOC0000071778",
+          "id_factura": "F000064232",
+          "fecha_contabilizacion": "2026-05-22",
+          "cuenta_contable": "240800",
+          "importe": "4795548544.12",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-06-21"
+        }
+      },
+      {
+        "registro_datos": 73256,
+        "linea_fisica_fin": 73257,
+        "valores": {
+          "id_movimiento": "M0000073256",
+          "documento_contable": "DOC0000073256",
+          "id_factura": "F000065561",
+          "fecha_contabilizacion": "2026-06-21",
+          "cuenta_contable": "240800",
+          "importe": "69100088.15",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-07-21"
+        }
+      },
+      {
+        "registro_datos": 74553,
+        "linea_fisica_fin": 74554,
+        "valores": {
+          "id_movimiento": "M0000074553",
+          "documento_contable": "DOC0000074553",
+          "id_factura": "F000066733",
+          "fecha_contabilizacion": "2026-04-16",
+          "cuenta_contable": "240800",
+          "importe": "3425391817.23",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-05-16"
+        }
+      },
+      {
+        "registro_datos": 74554,
+        "linea_fisica_fin": 74555,
+        "valores": {
+          "id_movimiento": "M0000074554",
+          "documento_contable": "REV0000074554",
+          "id_factura": "F000066733",
+          "fecha_contabilizacion": "2026-05-06",
+          "cuenta_contable": "240800",
+          "importe": "-3425391817.23",
+          "tipo_movimiento": "REVERSO",
+          "referencia_movimiento": "M0000074553",
+          "fecha_extraccion": "2026-05-16"
+        }
+      },
+      {
+        "registro_datos": 74555,
+        "linea_fisica_fin": 74556,
+        "valores": {
+          "id_movimiento": "M0000074555",
+          "documento_contable": "DOC0000074555",
+          "id_factura": "F000066733",
+          "fecha_contabilizacion": "2026-05-23",
+          "cuenta_contable": "240800",
+          "importe": "3425391817.23",
+          "tipo_movimiento": "RECONTABILIZACION",
+          "referencia_movimiento": "M0000074554",
+          "fecha_extraccion": "2026-06-02"
+        }
+      },
+      {
+        "registro_datos": 81900,
+        "linea_fisica_fin": 81901,
+        "valores": {
+          "id_movimiento": "M0000081900",
+          "documento_contable": "DOC0000081900",
+          "id_factura": "F000073296",
+          "fecha_contabilizacion": "2026-07-09",
+          "cuenta_contable": "240800",
+          "importe": "61628715.16",
+          "tipo_movimiento": "REGISTRO",
+          "referencia_movimiento": "",
+          "fecha_extraccion": "2026-08-08"
+        }
+      }
+    ]
+  }
+}

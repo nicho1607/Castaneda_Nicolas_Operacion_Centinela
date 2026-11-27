@@ -1,0 +1,23 @@
+# Entorno virtual
+.venv/
+
+# Temporales de Python y pruebas
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporales de notebooks
+.ipynb_checkpoints/
+
+# Evidencias versionables; excluir solo temporales
+outputs/.tmp/
+
+# Presentacion local
+# Documentación y presentación versionables
+
+# Datos completos y paquetes de entrega
+datos/
+*.zip
+
+# Configuracion privada
+.env
